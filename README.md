@@ -7,7 +7,8 @@ Este repositorio convierte en datos dos fuentes difíciles de usar tal como vien
 2. **Radio en vivo.** Se graban a la vez varias emisoras de Huánuco, se transcriben con Whisper y se
    clasifica cada tramo como noticia, anuncio, publicidad, música o ruido.
 
-Con esos datos se escribió un informe de dos páginas, [`informe/informe.tex`](informe/informe.tex), y una
+Con esos datos se escribió un informe de dos páginas, [`informe/informe.pdf`](informe/informe.pdf)
+(fuente: [`informe/informe.tex`](informe/informe.tex)), y una
 [presentación de 4 diapositivas](#presentación).
 
 ## Qué se hizo
@@ -33,7 +34,7 @@ Con esos datos se escribió un informe de dos páginas, [`informe/informe.tex`](
 - **Defensoría del Pueblo del Perú.** *Reportes Mensuales de Conflictos Sociales* N.º 258 a 269 (agosto
   2025 a julio 2026; faltan noviembre 2025 y enero 2026), 5 páginas por reporte, convertidas a imagen.
   Originales en <https://www.defensoria.gob.pe/categorias_de_documentos/reportes/>.
-  Los PDF no se suben al repositorio; deben ir en `insumos-clase2/pdfs-escaneados/`.
+  Los 10 PDF escaneados están en `insumos-clase2/pdfs-escaneados/`.
 - **Catálogo de radios** (`insumos-clase2/radios.csv`): 348 radios del Perú con la dirección de su señal
   en vivo. Viene del proyecto [Tremor](https://github.com/nicosil02/tremor) de Nicolás Silva Andújar
   (licencia MIT). La columna `respondio_30nov` indica qué radios respondieron en una prueba previa.
@@ -43,7 +44,6 @@ Con esos datos se escribió un informe de dos páginas, [`informe/informe.tex`](
 
 `.gitignore` deja fuera:
 
-- los PDF (incluido `informe/informe.pdf`, que se genera al compilar);
 - los audios;
 - el entorno de Python;
 - `datos/transcripciones/`, porque contiene letras completas de canciones con derechos de autor.
@@ -60,7 +60,7 @@ Funciona solo con el procesador; no hace falta una tarjeta gráfica.
 py -3.13 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 
-# 2. Defensoría: copiar los PDF a insumos-clase2\pdfs-escaneados\ y luego
+# 2. Defensoría (los PDF ya están en insumos-clase2\pdfs-escaneados\)
 .venv\Scripts\python scripts\ocr_pdfs.py            # unos 20 min para los 50 páginas
 .venv\Scripts\python scripts\extraer_cuadros.py
 .venv\Scripts\python scripts\validar_cuadros.py
@@ -115,11 +115,11 @@ Hay dos formas de verla completa:
 ## Estructura
 
 ```
-insumos-clase2/   datos de partida (LEEME.md, radios.csv; los PDF no se publican)
+insumos-clase2/   datos de partida (LEEME.md, radios.csv y los 10 PDF escaneados)
 scripts/          los seis programas descritos arriba
 datos/            resultados: OCR, cuadros en CSV, validación, radios.csv
 audio/            registro de grabaciones (los audios no se publican)
-informe/          informe.tex
+informe/          informe.tex e informe.pdf
 presentacion/     diapositivas en PNG, versión HTML y archivos fuente
 requirements.txt  paquetes y versiones exactas del entorno
 ```
