@@ -1,0 +1,665 @@
+{
+ "pdf": "reporte-269-2026-07-escaneado.pdf",
+ "pagina": 4,
+ "escala": 2,
+ "ancho": 1191,
+ "alto": 1684,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 269 - JULIO 2026",
+   "confianza": 0.9696,
+   "x0": 646,
+   "y0": 84,
+   "x1": 1079,
+   "y1": 113
+  },
+  {
+   "texto": "Cuadro N.° 15:",
+   "confianza": 0.9638,
+   "x0": 536,
+   "y0": 164,
+   "x1": 671,
+   "y1": 190
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES, SEGÚN ACTIVIDAD, JULIO 2026",
+   "confianza": 0.9841,
+   "x0": 277,
+   "y0": 187,
+   "x1": 930,
+   "y1": 220
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9994,
+   "x0": 516,
+   "y0": 217,
+   "x1": 689,
+   "y1": 244
+  },
+  {
+   "texto": "Actividad",
+   "confianza": 0.9983,
+   "x0": 441,
+   "y0": 244,
+   "x1": 531,
+   "y1": 271
+  },
+  {
+   "texto": "Conteo",
+   "confianza": 0.9999,
+   "x0": 674,
+   "y0": 249,
+   "x1": 743,
+   "y1": 274
+  },
+  {
+   "texto": "%",
+   "confianza": 0.9982,
+   "x0": 812,
+   "y0": 251,
+   "x1": 836,
+   "y1": 275
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 328,
+   "y0": 276,
+   "x1": 394,
+   "y1": 301
+  },
+  {
+   "texto": "94",
+   "confianza": 1.0,
+   "x0": 692,
+   "y0": 280,
+   "x1": 723,
+   "y1": 306
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "x0": 788,
+   "y0": 281,
+   "x1": 859,
+   "y1": 306
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9997,
+   "x0": 329,
+   "y0": 306,
+   "x1": 403,
+   "y1": 331
+  },
+  {
+   "texto": "61",
+   "confianza": 1.0,
+   "x0": 692,
+   "y0": 311,
+   "x1": 722,
+   "y1": 337
+  },
+  {
+   "texto": "64.9%",
+   "confianza": 1.0,
+   "x0": 794,
+   "y0": 313,
+   "x1": 854,
+   "y1": 338
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 0.9999,
+   "x0": 329,
+   "y0": 335,
+   "x1": 461,
+   "y1": 362
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "x0": 692,
+   "y0": 342,
+   "x1": 722,
+   "y1": 366
+  },
+  {
+   "texto": "17.0%",
+   "confianza": 1.0,
+   "x0": 793,
+   "y0": 343,
+   "x1": 854,
+   "y1": 367
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9998,
+   "x0": 328,
+   "y0": 365,
+   "x1": 546,
+   "y1": 393
+  },
+  {
+   "texto": "7",
+   "confianza": 0.9999,
+   "x0": 697,
+   "y0": 372,
+   "x1": 716,
+   "y1": 393
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "x0": 795,
+   "y0": 370,
+   "x1": 849,
+   "y1": 399
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9996,
+   "x0": 328,
+   "y0": 395,
+   "x1": 384,
+   "y1": 420
+  },
+  {
+   "texto": "7",
+   "confianza": 0.9999,
+   "x0": 696,
+   "y0": 400,
+   "x1": 717,
+   "y1": 424
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "x0": 797,
+   "y0": 402,
+   "x1": 847,
+   "y1": 425
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 0.9999,
+   "x0": 326,
+   "y0": 423,
+   "x1": 425,
+   "y1": 450
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "x0": 697,
+   "y0": 430,
+   "x1": 716,
+   "y1": 454
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 0.9999,
+   "x0": 797,
+   "y0": 432,
+   "x1": 846,
+   "y1": 455
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9995,
+   "x0": 326,
+   "y0": 453,
+   "x1": 402,
+   "y1": 481
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 697,
+   "y0": 460,
+   "x1": 716,
+   "y1": 484
+  },
+  {
+   "texto": "1.1%",
+   "confianza": 0.9999,
+   "x0": 797,
+   "y0": 462,
+   "x1": 846,
+   "y1": 485
+  },
+  {
+   "texto": "Agroindustrial",
+   "confianza": 1.0,
+   "x0": 326,
+   "y0": 483,
+   "x1": 457,
+   "y1": 510
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9948,
+   "x0": 696,
+   "y0": 490,
+   "x1": 715,
+   "y1": 513
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "x0": 795,
+   "y0": 490,
+   "x1": 847,
+   "y1": 515
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9926,
+   "x0": 327,
+   "y0": 512,
+   "x1": 582,
+   "y1": 532
+  },
+  {
+   "texto": "Gráfico N° 11",
+   "confianza": 0.9893,
+   "x0": 515,
+   "y0": 637,
+   "x1": 632,
+   "y1": 663
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES POR ACTIVIDAD, MAYO2026",
+   "confianza": 0.9994,
+   "x0": 236,
+   "y0": 659,
+   "x1": 911,
+   "y1": 696
+  },
+  {
+   "texto": "(Distribución porcentual)",
+   "confianza": 0.9975,
+   "x0": 464,
+   "y0": 692,
+   "x1": 683,
+   "y1": 718
+  },
+  {
+   "texto": "Hidrocarburos",
+   "confianza": 0.9999,
+   "x0": 535,
+   "y0": 764,
+   "x1": 647,
+   "y1": 789
+  },
+  {
+   "texto": "Residuos y saneamiento",
+   "confianza": 0.9914,
+   "x0": 794,
+   "y0": 755,
+   "x1": 978,
+   "y1": 779
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "x0": 863,
+   "y0": 777,
+   "x1": 907,
+   "y1": 800
+  },
+  {
+   "texto": "17.0%",
+   "confianza": 0.9943,
+   "x0": 565,
+   "y0": 787,
+   "x1": 617,
+   "y1": 810
+  },
+  {
+   "texto": "Otros",
+   "confianza": 0.9996,
+   "x0": 871,
+   "y0": 860,
+   "x1": 920,
+   "y1": 885
+  },
+  {
+   "texto": "7.4%",
+   "confianza": 1.0,
+   "x0": 873,
+   "y0": 883,
+   "x1": 915,
+   "y1": 907
+  },
+  {
+   "texto": "Minería",
+   "confianza": 0.9993,
+   "x0": 419,
+   "y0": 956,
+   "x1": 483,
+   "y1": 977
+  },
+  {
+   "texto": "64.9%",
+   "confianza": 1.0,
+   "x0": 424,
+   "y0": 974,
+   "x1": 478,
+   "y1": 999
+  },
+  {
+   "texto": "Forestales",
+   "confianza": 0.9999,
+   "x0": 806,
+   "y0": 968,
+   "x1": 888,
+   "y1": 992
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "x0": 825,
+   "y0": 991,
+   "x1": 869,
+   "y1": 1013
+  },
+  {
+   "texto": "Energía",
+   "confianza": 0.9994,
+   "x0": 837,
+   "y0": 1082,
+   "x1": 901,
+   "y1": 1109
+  },
+  {
+   "texto": "1.1%",
+   "confianza": 0.9999,
+   "x0": 845,
+   "y0": 1104,
+   "x1": 891,
+   "y1": 1129
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9785,
+   "x0": 245,
+   "y0": 1178,
+   "x1": 501,
+   "y1": 1199
+  },
+  {
+   "texto": "5.3 FRECUENCIA DE LOS CONFLICTOS SOCIOAMBIENTALES",
+   "confianza": 0.9906,
+   "x0": 115,
+   "y0": 1245,
+   "x1": 748,
+   "y1": 1279
+  },
+  {
+   "texto": "A continuación, la frecuencia mensual del último año:",
+   "confianza": 0.9967,
+   "x0": 153,
+   "y0": 1281,
+   "x1": 647,
+   "y1": 1310
+  },
+  {
+   "texto": "Cuadro N° 16:",
+   "confianza": 0.9896,
+   "x0": 522,
+   "y0": 1364,
+   "x1": 652,
+   "y1": 1390
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIOAMBIENTALES REGISTRADOS, POR MES, JULIO 2025-26",
+   "confianza": 0.9845,
+   "x0": 222,
+   "y0": 1385,
+   "x1": 951,
+   "y1": 1421
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9989,
+   "x0": 499,
+   "y0": 1417,
+   "x1": 673,
+   "y1": 1444
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 341,
+   "y0": 1451,
+   "x1": 390,
+   "y1": 1474
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 747,
+   "y0": 1455,
+   "x1": 800,
+   "y1": 1480
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9997,
+   "x0": 192,
+   "y0": 1476,
+   "x1": 225,
+   "y1": 1502
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 249,
+   "y0": 1478,
+   "x1": 294,
+   "y1": 1505
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "x0": 315,
+   "y0": 1479,
+   "x1": 354,
+   "y1": 1505
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9997,
+   "x0": 377,
+   "y0": 1480,
+   "x1": 417,
+   "y1": 1504
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9998,
+   "x0": 435,
+   "y0": 1480,
+   "x1": 482,
+   "y1": 1506
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9999,
+   "x0": 504,
+   "y0": 1481,
+   "x1": 540,
+   "y1": 1506
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "x0": 563,
+   "y0": 1481,
+   "x1": 605,
+   "y1": 1508
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "x0": 626,
+   "y0": 1482,
+   "x1": 668,
+   "y1": 1509
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 686,
+   "y0": 1485,
+   "x1": 731,
+   "y1": 1508
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 751,
+   "y0": 1485,
+   "x1": 792,
+   "y1": 1509
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 808,
+   "y0": 1483,
+   "x1": 859,
+   "y1": 1514
+  },
+  {
+   "texto": "Jun",
+   "confianza": 0.9999,
+   "x0": 876,
+   "y0": 1486,
+   "x1": 916,
+   "y1": 1513
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9986,
+   "x0": 945,
+   "y0": 1488,
+   "x1": 977,
+   "y1": 1512
+  },
+  {
+   "texto": "100",
+   "confianza": 1.0,
+   "x0": 188,
+   "y0": 1504,
+   "x1": 229,
+   "y1": 1531
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 256,
+   "y0": 1505,
+   "x1": 288,
+   "y1": 1531
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 318,
+   "y0": 1506,
+   "x1": 349,
+   "y1": 1532
+  },
+  {
+   "texto": "97",
+   "confianza": 1.0,
+   "x0": 380,
+   "y0": 1506,
+   "x1": 412,
+   "y1": 1532
+  },
+  {
+   "texto": "99",
+   "confianza": 1.0,
+   "x0": 443,
+   "y0": 1508,
+   "x1": 475,
+   "y1": 1534
+  },
+  {
+   "texto": "101",
+   "confianza": 1.0,
+   "x0": 498,
+   "y0": 1507,
+   "x1": 543,
+   "y1": 1538
+  },
+  {
+   "texto": "99",
+   "confianza": 1.0,
+   "x0": 568,
+   "y0": 1509,
+   "x1": 599,
+   "y1": 1536
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 631,
+   "y0": 1511,
+   "x1": 663,
+   "y1": 1537
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 692,
+   "y0": 1512,
+   "x1": 724,
+   "y1": 1537
+  },
+  {
+   "texto": "97",
+   "confianza": 1.0,
+   "x0": 754,
+   "y0": 1511,
+   "x1": 788,
+   "y1": 1540
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 819,
+   "y0": 1514,
+   "x1": 850,
+   "y1": 1540
+  },
+  {
+   "texto": "96",
+   "confianza": 1.0,
+   "x0": 881,
+   "y0": 1514,
+   "x1": 911,
+   "y1": 1540
+  },
+  {
+   "texto": "94",
+   "confianza": 0.9999,
+   "x0": 946,
+   "y0": 1516,
+   "x1": 975,
+   "y1": 1541
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD- DEFENSORÍA DEL PUEBLO 47",
+   "confianza": 0.9905,
+   "x0": 130,
+   "y0": 1567,
+   "x1": 1071,
+   "y1": 1605
+  }
+ ]
+}

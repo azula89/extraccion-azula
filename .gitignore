@@ -11,6 +11,10 @@
 *.wma
 *.opus
 
+# Transcripciones de radio: contienen letras completas de canciones (con derechos de autor).
+# Se regeneran con scripts/transcribir_audios.py
+datos/transcripciones/
+
 # Entorno de Python
 .venv/
 venv/

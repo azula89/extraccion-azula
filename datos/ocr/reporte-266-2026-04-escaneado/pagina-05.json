@@ -1,0 +1,1113 @@
+{
+ "pdf": "reporte-266-2026-04-escaneado.pdf",
+ "pagina": 5,
+ "escala": 2,
+ "ancho": 1191,
+ "alto": 1684,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 266 - ABRIL 2026",
+   "confianza": 0.9744,
+   "x0": 632,
+   "y0": 74,
+   "x1": 1068,
+   "y1": 97
+  },
+  {
+   "texto": "N°",
+   "confianza": 0.9393,
+   "x0": 123,
+   "y0": 138,
+   "x1": 144,
+   "y1": 156
+  },
+  {
+   "texto": "Fecha",
+   "confianza": 0.9998,
+   "x0": 206,
+   "y0": 136,
+   "x1": 257,
+   "y1": 158
+  },
+  {
+   "texto": "Medida",
+   "confianza": 1.0,
+   "x0": 336,
+   "y0": 136,
+   "x1": 392,
+   "y1": 157
+  },
+  {
+   "texto": "Actores",
+   "confianza": 0.9999,
+   "x0": 504,
+   "y0": 135,
+   "x1": 564,
+   "y1": 156
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 0.9998,
+   "x0": 678,
+   "y0": 134,
+   "x1": 727,
+   "y1": 156
+  },
+  {
+   "texto": "Demanda",
+   "confianza": 0.9997,
+   "x0": 898,
+   "y0": 132,
+   "x1": 970,
+   "y1": 153
+  },
+  {
+   "texto": "sintético y el mantenimiento de las",
+   "confianza": 0.9911,
+   "x0": 780,
+   "y0": 154,
+   "x1": 1087,
+   "y1": 177
+  },
+  {
+   "texto": "vías;",
+   "confianza": 0.9788,
+   "x0": 780,
+   "y0": 175,
+   "x1": 827,
+   "y1": 198
+  },
+  {
+   "texto": "Padres de familia de",
+   "confianza": 0.9989,
+   "x0": 444,
+   "y0": 200,
+   "x1": 625,
+   "y1": 219
+  },
+  {
+   "texto": "Iquitos,",
+   "confianza": 0.9941,
+   "x0": 671,
+   "y0": 209,
+   "x1": 735,
+   "y1": 230
+  },
+  {
+   "texto": "Exigen al Gobierno Regional de Loreto",
+   "confianza": 0.9801,
+   "x0": 782,
+   "y0": 206,
+   "x1": 1087,
+   "y1": 228
+  },
+  {
+   "texto": "la",
+   "confianza": 0.9995,
+   "x0": 443,
+   "y0": 219,
+   "x1": 466,
+   "y1": 241
+  },
+  {
+   "texto": "Institución",
+   "confianza": 0.9999,
+   "x0": 539,
+   "y0": 219,
+   "x1": 626,
+   "y1": 240
+  },
+  {
+   "texto": "200",
+   "confianza": 1.0,
+   "x0": 115,
+   "y0": 230,
+   "x1": 154,
+   "y1": 254
+  },
+  {
+   "texto": "30/04/2026",
+   "confianza": 1.0,
+   "x0": 183,
+   "y0": 229,
+   "x1": 280,
+   "y1": 253
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 1.0,
+   "x0": 332,
+   "y0": 229,
+   "x1": 397,
+   "y1": 251
+  },
+  {
+   "texto": "Maynas,",
+   "confianza": 0.9999,
+   "x0": 666,
+   "y0": 228,
+   "x1": 738,
+   "y1": 250
+  },
+  {
+   "texto": "la construcción del colegio, pedido que",
+   "confianza": 0.9763,
+   "x0": 781,
+   "y0": 226,
+   "x1": 1087,
+   "y1": 248
+  },
+  {
+   "texto": "Educativa",
+   "confianza": 0.9998,
+   "x0": 445,
+   "y0": 240,
+   "x1": 529,
+   "y1": 261
+  },
+  {
+   "texto": "María",
+   "confianza": 0.992,
+   "x0": 573,
+   "y0": 238,
+   "x1": 626,
+   "y1": 260
+  },
+  {
+   "texto": "Loreto",
+   "confianza": 1.0,
+   "x0": 674,
+   "y0": 248,
+   "x1": 732,
+   "y1": 270
+  },
+  {
+   "texto": "sostienen hace años",
+   "confianza": 0.9992,
+   "x0": 783,
+   "y0": 250,
+   "x1": 949,
+   "y1": 267
+  },
+  {
+   "texto": "Socorro N.° 6010194",
+   "confianza": 0.988,
+   "x0": 446,
+   "y0": 260,
+   "x1": 617,
+   "y1": 281
+  },
+  {
+   "texto": "Exigen al Jurado Nacional de",
+   "confianza": 0.9949,
+   "x0": 781,
+   "y0": 277,
+   "x1": 1089,
+   "y1": 302
+  },
+  {
+   "texto": "FDTC",
+   "confianza": 0.9999,
+   "x0": 444,
+   "y0": 291,
+   "x1": 499,
+   "y1": 313
+  },
+  {
+   "texto": "CGTP",
+   "confianza": 1.0,
+   "x0": 540,
+   "y0": 289,
+   "x1": 598,
+   "y1": 314
+  },
+  {
+   "texto": "Elecciones respetar los resultados del",
+   "confianza": 0.9915,
+   "x0": 783,
+   "y0": 300,
+   "x1": 1087,
+   "y1": 320
+  },
+  {
+   "texto": "Gremio",
+   "confianza": 1.0,
+   "x0": 445,
+   "y0": 313,
+   "x1": 509,
+   "y1": 334
+  },
+  {
+   "texto": "de",
+   "confianza": 1.0,
+   "x0": 599,
+   "y0": 312,
+   "x1": 627,
+   "y1": 333
+  },
+  {
+   "texto": "Cusco, Cusco,",
+   "confianza": 0.9972,
+   "x0": 644,
+   "y0": 311,
+   "x1": 763,
+   "y1": 332
+  },
+  {
+   "texto": "201",
+   "confianza": 1.0,
+   "x0": 115,
+   "y0": 323,
+   "x1": 153,
+   "y1": 347
+  },
+  {
+   "texto": "30/04/2026",
+   "confianza": 1.0,
+   "x0": 184,
+   "y0": 324,
+   "x1": 280,
+   "y1": 345
+  },
+  {
+   "texto": "Marcha",
+   "confianza": 1.0,
+   "x0": 331,
+   "y0": 322,
+   "x1": 398,
+   "y1": 347
+  },
+  {
+   "texto": "Golocineros,",
+   "confianza": 0.9999,
+   "x0": 444,
+   "y0": 330,
+   "x1": 549,
+   "y1": 355
+  },
+  {
+   "texto": "sufragio y cumplir la voluntad popular.",
+   "confianza": 0.997,
+   "x0": 783,
+   "y0": 321,
+   "x1": 1087,
+   "y1": 341
+  },
+  {
+   "texto": "Cusco",
+   "confianza": 0.9998,
+   "x0": 674,
+   "y0": 331,
+   "x1": 731,
+   "y1": 352
+  },
+  {
+   "texto": "Además, conmemoran el día del",
+   "confianza": 0.9829,
+   "x0": 782,
+   "y0": 339,
+   "x1": 1089,
+   "y1": 363
+  },
+  {
+   "texto": "Asamblea Regional",
+   "confianza": 0.9875,
+   "x0": 447,
+   "y0": 353,
+   "x1": 605,
+   "y1": 374
+  },
+  {
+   "texto": "trabajador",
+   "confianza": 1.0,
+   "x0": 783,
+   "y0": 362,
+   "x1": 869,
+   "y1": 383
+  },
+  {
+   "texto": "Exigen a la Fiscalía de la Nación",
+   "confianza": 0.9784,
+   "x0": 783,
+   "y0": 382,
+   "x1": 1090,
+   "y1": 405
+  },
+  {
+   "texto": "Arequipa,",
+   "confianza": 0.9998,
+   "x0": 662,
+   "y0": 413,
+   "x1": 744,
+   "y1": 438
+  },
+  {
+   "texto": "celeridad en investigaciones en torno",
+   "confianza": 0.9997,
+   "x0": 784,
+   "y0": 404,
+   "x1": 1089,
+   "y1": 424
+  },
+  {
+   "texto": "Arequipa,",
+   "confianza": 0.9995,
+   "x0": 661,
+   "y0": 433,
+   "x1": 746,
+   "y1": 460
+  },
+  {
+   "texto": "a fallecidos en Colcabamba. Rechazo",
+   "confianza": 0.9989,
+   "x0": 783,
+   "y0": 423,
+   "x1": 1088,
+   "y1": 445
+  },
+  {
+   "texto": "202",
+   "confianza": 1.0,
+   "x0": 117,
+   "y0": 437,
+   "x1": 155,
+   "y1": 461
+  },
+  {
+   "texto": "30/04/2026",
+   "confianza": 1.0,
+   "x0": 184,
+   "y0": 436,
+   "x1": 282,
+   "y1": 460
+  },
+  {
+   "texto": "Plantón",
+   "confianza": 0.9999,
+   "x0": 330,
+   "y0": 434,
+   "x1": 402,
+   "y1": 461
+  },
+  {
+   "texto": "Vecinos de Arequipa",
+   "confianza": 0.9996,
+   "x0": 447,
+   "y0": 437,
+   "x1": 616,
+   "y1": 458
+  },
+  {
+   "texto": "Arequipa",
+   "confianza": 0.9999,
+   "x0": 664,
+   "y0": 454,
+   "x1": 744,
+   "y1": 481
+  },
+  {
+   "texto": "a la candidata presidencial del Partido",
+   "confianza": 0.9981,
+   "x0": 784,
+   "y0": 445,
+   "x1": 1088,
+   "y1": 465
+  },
+  {
+   "texto": "Fuerza Popular. Contra la corrupción",
+   "confianza": 0.9858,
+   "x0": 784,
+   "y0": 465,
+   "x1": 1088,
+   "y1": 485
+  },
+  {
+   "texto": "en los diversos niveles del Estado.",
+   "confianza": 0.9897,
+   "x0": 783,
+   "y0": 484,
+   "x1": 1060,
+   "y1": 505
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9953,
+   "x0": 114,
+   "y0": 582,
+   "x1": 910,
+   "y1": 608
+  },
+  {
+   "texto": "Durante el mes se registraron cuatro personas heridas y una persona fallecida.",
+   "confianza": 0.9919,
+   "x0": 156,
+   "y0": 631,
+   "x1": 884,
+   "y1": 659
+  },
+  {
+   "texto": "Cuadro N° 21:",
+   "confianza": 0.9883,
+   "x0": 528,
+   "y0": 732,
+   "x1": 659,
+   "y1": 758
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, ABRIL 2026",
+   "confianza": 0.9856,
+   "x0": 277,
+   "y0": 759,
+   "x1": 911,
+   "y1": 784
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9967,
+   "x0": 450,
+   "y0": 786,
+   "x1": 737,
+   "y1": 811
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "x0": 623,
+   "y0": 820,
+   "x1": 706,
+   "y1": 844
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 1.0,
+   "x0": 924,
+   "y0": 819,
+   "x1": 999,
+   "y1": 841
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9992,
+   "x0": 239,
+   "y0": 849,
+   "x1": 356,
+   "y1": 874
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9998,
+   "x0": 738,
+   "y0": 851,
+   "x1": 793,
+   "y1": 878
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9996,
+   "x0": 1030,
+   "y0": 849,
+   "x1": 1084,
+   "y1": 876
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "x0": 538,
+   "y0": 866,
+   "x1": 594,
+   "y1": 892
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "x0": 636,
+   "y0": 866,
+   "x1": 699,
+   "y1": 892
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "x0": 832,
+   "y0": 864,
+   "x1": 888,
+   "y1": 891
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "x0": 924,
+   "y0": 864,
+   "x1": 988,
+   "y1": 890
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 0.9999,
+   "x0": 739,
+   "y0": 880,
+   "x1": 791,
+   "y1": 903
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "x0": 1030,
+   "y0": 878,
+   "x1": 1082,
+   "y1": 901
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 88,
+   "y0": 911,
+   "x1": 154,
+   "y1": 935
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 558,
+   "y0": 908,
+   "x1": 575,
+   "y1": 932
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9993,
+   "x0": 756,
+   "y0": 909,
+   "x1": 776,
+   "y1": 932
+  },
+  {
+   "texto": "4",
+   "confianza": 0.9997,
+   "x0": 850,
+   "y0": 906,
+   "x1": 871,
+   "y1": 931
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "x0": 946,
+   "y0": 906,
+   "x1": 967,
+   "y1": 930
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 1048,
+   "y0": 907,
+   "x1": 1066,
+   "y1": 928
+  },
+  {
+   "texto": "CASO: Providencia - Transporte hidrocarburos",
+   "confianza": 0.9775,
+   "x0": 87,
+   "y0": 936,
+   "x1": 500,
+   "y1": 961
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 557,
+   "y0": 950,
+   "x1": 575,
+   "y1": 972
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9993,
+   "x0": 754,
+   "y0": 947,
+   "x1": 776,
+   "y1": 973
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9976,
+   "x0": 850,
+   "y0": 947,
+   "x1": 871,
+   "y1": 972
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 1046,
+   "y0": 946,
+   "x1": 1067,
+   "y1": 970
+  },
+  {
+   "texto": "(Loreto)",
+   "confianza": 0.9999,
+   "x0": 89,
+   "y0": 966,
+   "x1": 167,
+   "y1": 991
+  },
+  {
+   "texto": "CASO: Crisis política - Diciembre 2022",
+   "confianza": 0.9965,
+   "x0": 88,
+   "y0": 991,
+   "x1": 427,
+   "y1": 1017
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "x0": 852,
+   "y0": 989,
+   "x1": 871,
+   "y1": 1013
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9999,
+   "x0": 946,
+   "y0": 988,
+   "x1": 967,
+   "y1": 1012
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9963,
+   "x0": 90,
+   "y0": 1020,
+   "x1": 347,
+   "y1": 1037
+  },
+  {
+   "texto": "Cuadro N° 22:",
+   "confianza": 0.9856,
+   "x0": 533,
+   "y0": 1071,
+   "x1": 661,
+   "y1": 1092
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, ABRIL 2025-26",
+   "confianza": 0.9848,
+   "x0": 333,
+   "y0": 1095,
+   "x1": 859,
+   "y1": 1120
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "x0": 511,
+   "y0": 1126,
+   "x1": 682,
+   "y1": 1147
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 444,
+   "y0": 1158,
+   "x1": 495,
+   "y1": 1184
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 850,
+   "y0": 1155,
+   "x1": 902,
+   "y1": 1181
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 202,
+   "y0": 1191,
+   "x1": 242,
+   "y1": 1214
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 256,
+   "y0": 1187,
+   "x1": 307,
+   "y1": 1217
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "x0": 324,
+   "y0": 1189,
+   "x1": 365,
+   "y1": 1215
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9998,
+   "x0": 389,
+   "y0": 1189,
+   "x1": 424,
+   "y1": 1213
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 447,
+   "y0": 1189,
+   "x1": 492,
+   "y1": 1215
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "x0": 512,
+   "y0": 1189,
+   "x1": 550,
+   "y1": 1212
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9997,
+   "x0": 573,
+   "y0": 1189,
+   "x1": 614,
+   "y1": 1212
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9998,
+   "x0": 632,
+   "y0": 1189,
+   "x1": 677,
+   "y1": 1211
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9999,
+   "x0": 698,
+   "y0": 1188,
+   "x1": 736,
+   "y1": 1211
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "x0": 758,
+   "y0": 1188,
+   "x1": 800,
+   "y1": 1210
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "x0": 820,
+   "y0": 1187,
+   "x1": 861,
+   "y1": 1210
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 880,
+   "y0": 1187,
+   "x1": 925,
+   "y1": 1209
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 948,
+   "y0": 1184,
+   "x1": 990,
+   "y1": 1210
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "x0": 206,
+   "y0": 1219,
+   "x1": 237,
+   "y1": 1244
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "x0": 329,
+   "y0": 1218,
+   "x1": 361,
+   "y1": 1243
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "x0": 391,
+   "y0": 1217,
+   "x1": 422,
+   "y1": 1243
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9999,
+   "x0": 458,
+   "y0": 1217,
+   "x1": 481,
+   "y1": 1242
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "x0": 572,
+   "y0": 1215,
+   "x1": 614,
+   "y1": 1242
+  },
+  {
+   "texto": "1",
+   "confianza": 0.999,
+   "x0": 645,
+   "y0": 1216,
+   "x1": 666,
+   "y1": 1241
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 833,
+   "y0": 1215,
+   "x1": 854,
+   "y1": 1240
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 959,
+   "y0": 1214,
+   "x1": 980,
+   "y1": 1238
+  },
+  {
+   "texto": "-",
+   "confianza": 0.6346,
+   "x0": 900,
+   "y0": 1225,
+   "x1": 910,
+   "y1": 1234
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9831,
+   "x0": 195,
+   "y0": 1252,
+   "x1": 461,
+   "y1": 1272
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9944,
+   "x0": 533,
+   "y0": 1330,
+   "x1": 661,
+   "y1": 1350
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES,ABRIL 2025-26",
+   "confianza": 0.9902,
+   "x0": 329,
+   "y0": 1354,
+   "x1": 866,
+   "y1": 1379
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "x0": 512,
+   "y0": 1383,
+   "x1": 685,
+   "y1": 1407
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 444,
+   "y0": 1412,
+   "x1": 495,
+   "y1": 1438
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 858,
+   "y0": 1411,
+   "x1": 908,
+   "y1": 1434
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 196,
+   "y0": 1444,
+   "x1": 239,
+   "y1": 1471
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 256,
+   "y0": 1445,
+   "x1": 305,
+   "y1": 1471
+  },
+  {
+   "texto": "Jun",
+   "confianza": 0.9999,
+   "x0": 323,
+   "y0": 1445,
+   "x1": 363,
+   "y1": 1469
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9999,
+   "x0": 390,
+   "y0": 1443,
+   "x1": 424,
+   "y1": 1469
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 445,
+   "y0": 1441,
+   "x1": 493,
+   "y1": 1472
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "x0": 514,
+   "y0": 1443,
+   "x1": 553,
+   "y1": 1469
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9996,
+   "x0": 576,
+   "y0": 1443,
+   "x1": 617,
+   "y1": 1467
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "x0": 638,
+   "y0": 1443,
+   "x1": 682,
+   "y1": 1466
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9998,
+   "x0": 704,
+   "y0": 1442,
+   "x1": 741,
+   "y1": 1466
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "x0": 764,
+   "y0": 1442,
+   "x1": 806,
+   "y1": 1466
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "x0": 828,
+   "y0": 1441,
+   "x1": 869,
+   "y1": 1465
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 887,
+   "y0": 1440,
+   "x1": 935,
+   "y1": 1466
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 958,
+   "y0": 1440,
+   "x1": 998,
+   "y1": 1464
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 395,
+   "y0": 1474,
+   "x1": 417,
+   "y1": 1498
+  },
+  {
+   "texto": "2",
+   "confianza": 1.0,
+   "x0": 585,
+   "y0": 1472,
+   "x1": 608,
+   "y1": 1496
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 649,
+   "y0": 1472,
+   "x1": 671,
+   "y1": 1496
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 903,
+   "y0": 1470,
+   "x1": 924,
+   "y1": 1494
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 967,
+   "y0": 1470,
+   "x1": 988,
+   "y1": 1493
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9858,
+   "x0": 189,
+   "y0": 1505,
+   "x1": 456,
+   "y1": 1526
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD- DEFENSORÍA DEL PUEBLO 96",
+   "confianza": 0.9892,
+   "x0": 141,
+   "y0": 1578,
+   "x1": 1090,
+   "y1": 1608
+  }
+ ]
+}

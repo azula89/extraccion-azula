@@ -1,0 +1,13 @@
+﻿archivo,mes,pdf_pagina,problema,detalle
+cuadro_conflictos_sociales_estado_region.csv,2026-02,"reporte-264-2026-02-escaneado.pdf, p. 1",nombre escrito distinto,'Multiregional' en vez de 'Multirregional' (como en 9 meses)
+cuadro_conflictos_sociales_estado_region.csv,2026-04,"reporte-266-2026-04-escaneado.pdf, p. 1",categoría faltante,no aparece 'Callao' (sí está en 6 de 10 meses)
+cuadro_conflictos_sociales_estado_region.csv,2026-05,"reporte-267-2026-05-escaneado.pdf, p. 1",categoría faltante,no aparece 'Callao' (sí está en 6 de 10 meses)
+cuadro_conflictos_sociales_estado_region.csv,2026-06,"reporte-268-2026-06-escaneado.pdf, p. 1",categoría faltante,no aparece 'Callao' (sí está en 6 de 10 meses)
+cuadro_conflictos_sociales_estado_region.csv,2026-07,"reporte-269-2026-07-escaneado.pdf, p. 1",categoría faltante,no aparece 'Callao' (sí está en 6 de 10 meses)
+cuadro_conflictos_sociales_nuevos_registrados_mes.csv,2026-05,"reporte-267-2026-05-escaneado.pdf, p. 2",dato distinto entre reportes,"periodo 2026-05 = 8  (otros reportes: 2026-06: 8, 2026-07: 4)"
+cuadro_conflictos_sociales_nuevos_registrados_mes.csv,2026-06,"reporte-268-2026-06-escaneado.pdf, p. 2",dato distinto entre reportes,"periodo 2026-05 = 8  (otros reportes: 2026-05: 8, 2026-07: 4)"
+cuadro_conflictos_sociales_nuevos_registrados_mes.csv,2026-07,"reporte-269-2026-07-escaneado.pdf, p. 2",dato distinto entre reportes,"periodo 2026-05 = 4  (otros reportes: 2026-05: 8, 2026-06: 8)"
+cuadro_conflictos_socioambientales_actividad.csv,2025-08,"reporte-258-2025-08-escaneado.pdf, p. 4",suma de %,las filas suman 103.4%; TOTAL dice 100.0%
+cuadro_conflictos_socioambientales_actividad.csv,2025-08,"reporte-258-2025-08-escaneado.pdf, p. 4",suma de filas ≠ TOTAL,"columna 'Conteo': filas suman 100, TOTAL dice 98"
+cuadro_muertos_heridos_conflictos_sociales.csv,2026-07,"reporte-269-2026-07-escaneado.pdf, p. 5",suma de filas ≠ TOTAL,"columna 'Heridos Civiles': filas suman 7, TOTAL dice 0"
+cuadro_muertos_heridos_conflictos_sociales.csv,2026-07,"reporte-269-2026-07-escaneado.pdf, p. 5",suma de filas ≠ TOTAL,"columna 'Heridos Total': filas suman 7, TOTAL dice 0"

@@ -1,0 +1,10 @@
+﻿radio,provincia,minuto,hasta,tipo,es_contenido,tema,lugar,cita_literal,nota,archivo
+Bethel Radio Tingo María,Leoncio Prado,00:00,00:18,publicidad,no,Cuña de la propia emisora,,Conectate y Escucha. Betel Música.,Identificación de la radio (autopromoción),huanuco_bethel-radio-tingo-maria_20261130-2055.mp3
+Bethel Radio Tingo María,Leoncio Prado,00:18,03:10,música,no,Canción religiosa,,,Letra mayormente en hebreo; Whisper la transcribe con errores,huanuco_bethel-radio-tingo-maria_20261130-2055.mp3
+Radio Adonai Canal de Salvación,Leoncio Prado,00:00,03:06,música,no,Sin voz reconocible,,,"No verificado de oído: el audio no está en silencio, pero Whisper no reconoció voz y solo produjo alucinaciones (""Música"", números, ""Amara.org"")",huanuco_radio-adonai-canal-de-salvacion_20261130-2055.mp3
+Radio Pulsar,Ambo,00:00,01:36,música,no,Canción romántica,,,,huanuco_radio-pulsar_20261130-2055.aac
+Radio Pulsar,Ambo,01:36,01:50,publicidad,no,Cuña de la propia emisora,,"Ella y Generosa, Pulsares, 100.5, Primer Lugar",Identificación de la radio (autopromoción); la versión con filtro de voz leyó «Tierra bella y generosa / Pulsar / 100.5 / Primer lugar»,huanuco_radio-pulsar_20261130-2055.aac
+Radio Pulsar,Ambo,01:50,03:14,música,no,Canción romántica,,,,huanuco_radio-pulsar_20261130-2055.aac
+Radio Rumba,Huanuco,00:00,02:44,música,no,Canción (cumbia),,,Whisper reconoce «Corazón Serrano» al inicio,huanuco_radio-rumba_20261130-2055.mp3
+Radio Rumba,Huanuco,02:44,03:05,publicidad,no,Cuña de la propia emisora,Perú,Radio Rumba está a buen asa en todo el Perú,Identificación de la radio (autopromoción),huanuco_radio-rumba_20261130-2055.mp3
+Sonika Online,Huanuco,00:00,03:10,música,no,Canción pop,,,,huanuco_sonika-online_20261130-2055.mp3

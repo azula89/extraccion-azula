@@ -1,0 +1,537 @@
+{
+ "pdf": "reporte-265-2026-03-escaneado.pdf",
+ "pagina": 3,
+ "escala": 2,
+ "ancho": 1191,
+ "alto": 1684,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 265 - Marzo 2026",
+   "confianza": 0.9696,
+   "x0": 625,
+   "y0": 74,
+   "x1": 1064,
+   "y1": 102
+  },
+  {
+   "texto": "V. CONFLICTOSSOCIALES DE ACUERDO A TIPO",
+   "confianza": 0.985,
+   "x0": 112,
+   "y0": 146,
+   "x1": 696,
+   "y1": 174
+  },
+  {
+   "texto": "Los conflictos socioambientales ocuparon el 50.8% (98 casos) del total de conflictos registrados en el",
+   "confianza": 0.9911,
+   "x0": 152,
+   "y0": 183,
+   "x1": 1092,
+   "y1": 215
+  },
+  {
+   "texto": "mes. Le siguen los conflictos por asuntos de gobierno nacional, con 17.6% (34 casos). A continuación,",
+   "confianza": 0.9907,
+   "x0": 153,
+   "y0": 210,
+   "x1": 1092,
+   "y1": 242
+  },
+  {
+   "texto": "el cuadro de distribución de acuerdo a tipo:",
+   "confianza": 0.9783,
+   "x0": 153,
+   "y0": 241,
+   "x1": 555,
+   "y1": 265
+  },
+  {
+   "texto": "Cuadro N.° 15:",
+   "confianza": 0.9861,
+   "x0": 521,
+   "y0": 290,
+   "x1": 657,
+   "y1": 314
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES, SEGÚN TIPO, MARZO 2026",
+   "confianza": 0.9759,
+   "x0": 331,
+   "y0": 315,
+   "x1": 847,
+   "y1": 342
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9998,
+   "x0": 503,
+   "y0": 342,
+   "x1": 676,
+   "y1": 368
+  },
+  {
+   "texto": "Tipo",
+   "confianza": 0.9999,
+   "x0": 446,
+   "y0": 374,
+   "x1": 493,
+   "y1": 402
+  },
+  {
+   "texto": "N° casos",
+   "confianza": 0.962,
+   "x0": 651,
+   "y0": 372,
+   "x1": 733,
+   "y1": 396
+  },
+  {
+   "texto": "%",
+   "confianza": 0.9994,
+   "x0": 800,
+   "y0": 371,
+   "x1": 823,
+   "y1": 395
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 311,
+   "y0": 405,
+   "x1": 378,
+   "y1": 430
+  },
+  {
+   "texto": "193",
+   "confianza": 1.0,
+   "x0": 672,
+   "y0": 401,
+   "x1": 714,
+   "y1": 428
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "x0": 777,
+   "y0": 402,
+   "x1": 846,
+   "y1": 424
+  },
+  {
+   "texto": "Socioambiental",
+   "confianza": 0.9999,
+   "x0": 313,
+   "y0": 434,
+   "x1": 456,
+   "y1": 460
+  },
+  {
+   "texto": "98",
+   "confianza": 1.0,
+   "x0": 677,
+   "y0": 432,
+   "x1": 708,
+   "y1": 457
+  },
+  {
+   "texto": "50.8%",
+   "confianza": 1.0,
+   "x0": 780,
+   "y0": 430,
+   "x1": 842,
+   "y1": 455
+  },
+  {
+   "texto": "Asuntos de gobierno nacional",
+   "confianza": 0.9995,
+   "x0": 314,
+   "y0": 463,
+   "x1": 581,
+   "y1": 488
+  },
+  {
+   "texto": "34",
+   "confianza": 1.0,
+   "x0": 678,
+   "y0": 461,
+   "x1": 708,
+   "y1": 487
+  },
+  {
+   "texto": "17.6%",
+   "confianza": 1.0,
+   "x0": 783,
+   "y0": 461,
+   "x1": 841,
+   "y1": 483
+  },
+  {
+   "texto": "Asuntos de gobierno local",
+   "confianza": 0.9983,
+   "x0": 315,
+   "y0": 492,
+   "x1": 547,
+   "y1": 517
+  },
+  {
+   "texto": "17",
+   "confianza": 1.0,
+   "x0": 678,
+   "y0": 490,
+   "x1": 708,
+   "y1": 516
+  },
+  {
+   "texto": "8.8%",
+   "confianza": 0.9999,
+   "x0": 786,
+   "y0": 489,
+   "x1": 837,
+   "y1": 514
+  },
+  {
+   "texto": "Asuntos de gobierno regional",
+   "confianza": 0.9996,
+   "x0": 314,
+   "y0": 521,
+   "x1": 579,
+   "y1": 547
+  },
+  {
+   "texto": "15",
+   "confianza": 1.0,
+   "x0": 678,
+   "y0": 519,
+   "x1": 708,
+   "y1": 545
+  },
+  {
+   "texto": "7.8%",
+   "confianza": 1.0,
+   "x0": 788,
+   "y0": 519,
+   "x1": 837,
+   "y1": 542
+  },
+  {
+   "texto": "Comunal",
+   "confianza": 1.0,
+   "x0": 315,
+   "y0": 554,
+   "x1": 399,
+   "y1": 578
+  },
+  {
+   "texto": "11",
+   "confianza": 1.0,
+   "x0": 679,
+   "y0": 550,
+   "x1": 708,
+   "y1": 576
+  },
+  {
+   "texto": "5.7%",
+   "confianza": 1.0,
+   "x0": 787,
+   "y0": 548,
+   "x1": 839,
+   "y1": 574
+  },
+  {
+   "texto": "Otros asuntos",
+   "confianza": 0.9998,
+   "x0": 315,
+   "y0": 584,
+   "x1": 442,
+   "y1": 605
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "x0": 686,
+   "y0": 581,
+   "x1": 703,
+   "y1": 605
+  },
+  {
+   "texto": "4.1%",
+   "confianza": 1.0,
+   "x0": 787,
+   "y0": 578,
+   "x1": 839,
+   "y1": 604
+  },
+  {
+   "texto": "Demarcación territorial",
+   "confianza": 0.9995,
+   "x0": 316,
+   "y0": 613,
+   "x1": 526,
+   "y1": 635
+  },
+  {
+   "texto": "6",
+   "confianza": 0.9999,
+   "x0": 686,
+   "y0": 611,
+   "x1": 704,
+   "y1": 632
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 0.9999,
+   "x0": 788,
+   "y0": 609,
+   "x1": 838,
+   "y1": 631
+  },
+  {
+   "texto": "Laboral",
+   "confianza": 1.0,
+   "x0": 316,
+   "y0": 643,
+   "x1": 387,
+   "y1": 664
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 685,
+   "y0": 638,
+   "x1": 706,
+   "y1": 663
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 0.9999,
+   "x0": 788,
+   "y0": 636,
+   "x1": 839,
+   "y1": 662
+  },
+  {
+   "texto": "Cultivo ilegal de coca",
+   "confianza": 0.9995,
+   "x0": 315,
+   "y0": 669,
+   "x1": 507,
+   "y1": 695
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9919,
+   "x0": 685,
+   "y0": 667,
+   "x1": 705,
+   "y1": 693
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 0.9999,
+   "x0": 788,
+   "y0": 666,
+   "x1": 840,
+   "y1": 692
+  },
+  {
+   "texto": "Electoral",
+   "confianza": 1.0,
+   "x0": 316,
+   "y0": 702,
+   "x1": 400,
+   "y1": 726
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9657,
+   "x0": 685,
+   "y0": 697,
+   "x1": 706,
+   "y1": 723
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "x0": 788,
+   "y0": 696,
+   "x1": 840,
+   "y1": 722
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9946,
+   "x0": 317,
+   "y0": 735,
+   "x1": 573,
+   "y1": 757
+  },
+  {
+   "texto": "Gráfico N° 9",
+   "confianza": 0.9496,
+   "x0": 540,
+   "y0": 838,
+   "x1": 649,
+   "y1": 864
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES SEGÚN TIPO, MARZO 2026",
+   "confianza": 0.9766,
+   "x0": 318,
+   "y0": 864,
+   "x1": 871,
+   "y1": 892
+  },
+  {
+   "texto": "(Distribución porcentual)",
+   "confianza": 0.9999,
+   "x0": 486,
+   "y0": 893,
+   "x1": 705,
+   "y1": 919
+  },
+  {
+   "texto": "Asuntos de gobierno nacional",
+   "confianza": 0.9919,
+   "x0": 259,
+   "y0": 949,
+   "x1": 483,
+   "y1": 971
+  },
+  {
+   "texto": "Asuntos de gobierno local",
+   "confianza": 0.9998,
+   "x0": 729,
+   "y0": 951,
+   "x1": 925,
+   "y1": 973
+  },
+  {
+   "texto": "17.6%",
+   "confianza": 1.0,
+   "x0": 346,
+   "y0": 970,
+   "x1": 398,
+   "y1": 992
+  },
+  {
+   "texto": "8.8%",
+   "confianza": 1.0,
+   "x0": 805,
+   "y0": 973,
+   "x1": 849,
+   "y1": 995
+  },
+  {
+   "texto": "Asuntos de gobierno regional",
+   "confianza": 0.9862,
+   "x0": 706,
+   "y0": 1024,
+   "x1": 928,
+   "y1": 1046
+  },
+  {
+   "texto": "7.8%",
+   "confianza": 1.0,
+   "x0": 797,
+   "y0": 1045,
+   "x1": 840,
+   "y1": 1067
+  },
+  {
+   "texto": "Comunal",
+   "confianza": 1.0,
+   "x0": 791,
+   "y0": 1078,
+   "x1": 862,
+   "y1": 1099
+  },
+  {
+   "texto": "5.7%",
+   "confianza": 1.0,
+   "x0": 804,
+   "y0": 1099,
+   "x1": 848,
+   "y1": 1122
+  },
+  {
+   "texto": "Otros asuntos",
+   "confianza": 0.9998,
+   "x0": 782,
+   "y0": 1139,
+   "x1": 888,
+   "y1": 1156
+  },
+  {
+   "texto": "4.1%",
+   "confianza": 1.0,
+   "x0": 813,
+   "y0": 1159,
+   "x1": 857,
+   "y1": 1182
+  },
+  {
+   "texto": "Socioambiental",
+   "confianza": 0.9998,
+   "x0": 315,
+   "y0": 1177,
+   "x1": 435,
+   "y1": 1197
+  },
+  {
+   "texto": "50.8%",
+   "confianza": 1.0,
+   "x0": 349,
+   "y0": 1197,
+   "x1": 402,
+   "y1": 1219
+  },
+  {
+   "texto": "Demarcación territorial",
+   "confianza": 0.9999,
+   "x0": 745,
+   "y0": 1205,
+   "x1": 922,
+   "y1": 1225
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 1.0,
+   "x0": 812,
+   "y0": 1225,
+   "x1": 856,
+   "y1": 1247
+  },
+  {
+   "texto": "Laboral",
+   "confianza": 0.9999,
+   "x0": 802,
+   "y0": 1274,
+   "x1": 864,
+   "y1": 1295
+  },
+  {
+   "texto": "2.1%",
+   "confianza": 1.0,
+   "x0": 810,
+   "y0": 1298,
+   "x1": 855,
+   "y1": 1320
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.99,
+   "x0": 178,
+   "y0": 1362,
+   "x1": 435,
+   "y1": 1382
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD- DEFENSORÍA DEL PUEBLO 29",
+   "confianza": 0.9914,
+   "x0": 145,
+   "y0": 1572,
+   "x1": 1092,
+   "y1": 1606
+  }
+ ]
+}

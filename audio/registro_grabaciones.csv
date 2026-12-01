@@ -1,0 +1,6 @@
+﻿fecha,medio,departamento,provincia,stream,grabo,segundos_audio,kb,formato,conexiones,archivo,errores
+20261130-2055,Radio Rumba,Huanuco,Huanuco,https://radio.sistemasandinos.org/7504/stream,si,185.6,7248,audio/mpeg,1,huanuco_radio-rumba_20261130-2055.mp3,
+20261130-2055,Sonika Online,Huanuco,Huanuco,https://sp01.servidor.stream/8086/stream,si,189.8,4448,audio/mpeg,1,huanuco_sonika-online_20261130-2055.mp3,
+20261130-2055,Bethel Radio Tingo María,Huanuco,Leoncio Prado,https://stm22.voxhd.com.br:10418/stream,si,190.5,4464,audio/mpeg,1,huanuco_bethel-radio-tingo-maria_20261130-2055.mp3,
+20261130-2055,Radio Adonai Canal de Salvación,Huanuco,Leoncio Prado,https://app.sonicpanelradio.com/8086/stream,si,186.4,2912,audio/mpeg,1,huanuco_radio-adonai-canal-de-salvacion_20261130-2055.mp3,
+20261130-2055,Radio Pulsar,Huanuco,Ambo,https://panel.innovatestream.pe:10953/stream,si,194.5,1520,audio/aacp,1,huanuco_radio-pulsar_20261130-2055.aac,

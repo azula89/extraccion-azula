@@ -1,0 +1,10 @@
+archivo,desde,hasta,tipo,tema,lugar,nota
+huanuco_bethel-radio-tingo-maria_20261130-2055.mp3,00:00,00:18,publicidad,Cuña de la propia emisora,,Identificación de la radio (autopromoción)
+huanuco_bethel-radio-tingo-maria_20261130-2055.mp3,00:18,03:10,música,Canción religiosa,,Letra mayormente en hebreo; Whisper la transcribe con errores
+huanuco_radio-adonai-canal-de-salvacion_20261130-2055.mp3,00:00,03:06,música,Sin voz reconocible,,"No verificado de oído: el audio no está en silencio, pero Whisper no reconoció voz y solo produjo alucinaciones (""Música"", números, ""Amara.org"")"
+huanuco_radio-pulsar_20261130-2055.aac,00:00,01:36,música,Canción romántica,,
+huanuco_radio-pulsar_20261130-2055.aac,01:36,01:50,publicidad,Cuña de la propia emisora,,Identificación de la radio (autopromoción); la versión con filtro de voz leyó «Tierra bella y generosa / Pulsar / 100.5 / Primer lugar»
+huanuco_radio-pulsar_20261130-2055.aac,01:50,03:14,música,Canción romántica,,
+huanuco_radio-rumba_20261130-2055.mp3,00:00,02:44,música,Canción (cumbia),,Whisper reconoce «Corazón Serrano» al inicio
+huanuco_radio-rumba_20261130-2055.mp3,02:44,03:05,publicidad,Cuña de la propia emisora,Perú,Identificación de la radio (autopromoción)
+huanuco_sonika-online_20261130-2055.mp3,00:00,03:10,música,Canción pop,,

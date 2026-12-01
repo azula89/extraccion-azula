@@ -1,0 +1,793 @@
+{
+ "pdf": "reporte-265-2026-03-escaneado.pdf",
+ "pagina": 5,
+ "escala": 2,
+ "ancho": 1191,
+ "alto": 1684,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 265 - Marzo 2026",
+   "confianza": 0.9729,
+   "x0": 624,
+   "y0": 77,
+   "x1": 1059,
+   "y1": 104
+  },
+  {
+   "texto": "9.2 HECHOS DE VIOLENCIA CONTRA LA VIDA Y LA INTEGRIDAD PERSONAL",
+   "confianza": 0.9958,
+   "x0": 111,
+   "y0": 177,
+   "x1": 901,
+   "y1": 208
+  },
+  {
+   "texto": "Durante el mes se registraron 2 personas heridas y 1 fallecida.",
+   "confianza": 0.9878,
+   "x0": 153,
+   "y0": 228,
+   "x1": 730,
+   "y1": 258
+  },
+  {
+   "texto": "Cuadro N° 23:",
+   "confianza": 0.9918,
+   "x0": 523,
+   "y0": 328,
+   "x1": 654,
+   "y1": 354
+  },
+  {
+   "texto": "PERÚ: MUERTOS Y/O HERIDOS EN CONFLICTOS SOCIALES, MARZO 2026",
+   "confianza": 0.9901,
+   "x0": 264,
+   "y0": 352,
+   "x1": 910,
+   "y1": 381
+  },
+  {
+   "texto": "(Número de muertos y heridos)",
+   "confianza": 0.9994,
+   "x0": 445,
+   "y0": 380,
+   "x1": 732,
+   "y1": 407
+  },
+  {
+   "texto": "Muertos",
+   "confianza": 1.0,
+   "x0": 618,
+   "y0": 415,
+   "x1": 701,
+   "y1": 439
+  },
+  {
+   "texto": "Heridos",
+   "confianza": 0.9999,
+   "x0": 914,
+   "y0": 410,
+   "x1": 991,
+   "y1": 435
+  },
+  {
+   "texto": "Lugar-Caso",
+   "confianza": 0.9994,
+   "x0": 236,
+   "y0": 446,
+   "x1": 353,
+   "y1": 471
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9997,
+   "x0": 730,
+   "y0": 446,
+   "x1": 786,
+   "y1": 472
+  },
+  {
+   "texto": "PNP/",
+   "confianza": 0.9999,
+   "x0": 1021,
+   "y0": 441,
+   "x1": 1074,
+   "y1": 468
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "x0": 533,
+   "y0": 461,
+   "x1": 590,
+   "y1": 488
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "x0": 629,
+   "y0": 460,
+   "x1": 693,
+   "y1": 486
+  },
+  {
+   "texto": "Total",
+   "confianza": 1.0,
+   "x0": 826,
+   "y0": 457,
+   "x1": 881,
+   "y1": 483
+  },
+  {
+   "texto": "Civiles",
+   "confianza": 1.0,
+   "x0": 916,
+   "y0": 456,
+   "x1": 980,
+   "y1": 482
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "x0": 731,
+   "y0": 472,
+   "x1": 786,
+   "y1": 497
+  },
+  {
+   "texto": "FFAA",
+   "confianza": 1.0,
+   "x0": 1021,
+   "y0": 468,
+   "x1": 1074,
+   "y1": 493
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9992,
+   "x0": 552,
+   "y0": 502,
+   "x1": 573,
+   "y1": 527
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9996,
+   "x0": 653,
+   "y0": 502,
+   "x1": 671,
+   "y1": 524
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9997,
+   "x0": 843,
+   "y0": 499,
+   "x1": 864,
+   "y1": 524
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9998,
+   "x0": 938,
+   "y0": 498,
+   "x1": 959,
+   "y1": 523
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 84,
+   "y0": 506,
+   "x1": 153,
+   "y1": 534
+  },
+  {
+   "texto": "CASO: Poseción de terrenos - King Group y la",
+   "confianza": 0.9948,
+   "x0": 87,
+   "y0": 533,
+   "x1": 450,
+   "y1": 557
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 552,
+   "y0": 542,
+   "x1": 573,
+   "y1": 566
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9983,
+   "x0": 652,
+   "y0": 540,
+   "x1": 673,
+   "y1": 565
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9995,
+   "x0": 844,
+   "y0": 536,
+   "x1": 865,
+   "y1": 561
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9998,
+   "x0": 938,
+   "y0": 536,
+   "x1": 959,
+   "y1": 560
+  },
+  {
+   "texto": "Empresa Shougang Hierro Perú (Ica)",
+   "confianza": 0.9962,
+   "x0": 88,
+   "y0": 557,
+   "x1": 381,
+   "y1": 581
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9872,
+   "x0": 88,
+   "y0": 581,
+   "x1": 344,
+   "y1": 602
+  },
+  {
+   "texto": "Cuadro N° 24:",
+   "confianza": 0.9928,
+   "x0": 527,
+   "y0": 629,
+   "x1": 657,
+   "y1": 655
+  },
+  {
+   "texto": "PERÚ: HERIDOS EN CONFLICTOS SOCIALES, MARZO 2025-26",
+   "confianza": 0.9917,
+   "x0": 324,
+   "y0": 654,
+   "x1": 861,
+   "y1": 683
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9999,
+   "x0": 507,
+   "y0": 683,
+   "x1": 679,
+   "y1": 709
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 472,
+   "y0": 720,
+   "x1": 523,
+   "y1": 743
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 875,
+   "y0": 713,
+   "x1": 927,
+   "y1": 739
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 317,
+   "y0": 748,
+   "x1": 369,
+   "y1": 778
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "x0": 384,
+   "y0": 751,
+   "x1": 426,
+   "y1": 774
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9998,
+   "x0": 448,
+   "y0": 747,
+   "x1": 485,
+   "y1": 774
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 505,
+   "y0": 748,
+   "x1": 550,
+   "y1": 775
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9998,
+   "x0": 570,
+   "y0": 748,
+   "x1": 610,
+   "y1": 773
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9997,
+   "x0": 630,
+   "y0": 746,
+   "x1": 673,
+   "y1": 772
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "x0": 688,
+   "y0": 746,
+   "x1": 736,
+   "y1": 772
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9998,
+   "x0": 755,
+   "y0": 745,
+   "x1": 795,
+   "y1": 771
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9999,
+   "x0": 814,
+   "y0": 745,
+   "x1": 856,
+   "y1": 769
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "x0": 876,
+   "y0": 744,
+   "x1": 916,
+   "y1": 768
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 938,
+   "y0": 742,
+   "x1": 986,
+   "y1": 768
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 198,
+   "y0": 754,
+   "x1": 245,
+   "y1": 776
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 262,
+   "y0": 752,
+   "x1": 303,
+   "y1": 775
+  },
+  {
+   "texto": "21",
+   "confianza": 1.0,
+   "x0": 264,
+   "y0": 778,
+   "x1": 298,
+   "y1": 807
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "x0": 389,
+   "y0": 777,
+   "x1": 421,
+   "y1": 804
+  },
+  {
+   "texto": "23",
+   "confianza": 1.0,
+   "x0": 451,
+   "y0": 776,
+   "x1": 483,
+   "y1": 803
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9999,
+   "x0": 517,
+   "y0": 776,
+   "x1": 540,
+   "y1": 802
+  },
+  {
+   "texto": "131",
+   "confianza": 1.0,
+   "x0": 630,
+   "y0": 774,
+   "x1": 673,
+   "y1": 801
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9996,
+   "x0": 701,
+   "y0": 774,
+   "x1": 725,
+   "y1": 799
+  },
+  {
+   "texto": "-",
+   "confianza": 0.4163,
+   "x0": 831,
+   "y0": 780,
+   "x1": 844,
+   "y1": 794
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 886,
+   "y0": 772,
+   "x1": 910,
+   "y1": 797
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.986,
+   "x0": 194,
+   "y0": 811,
+   "x1": 459,
+   "y1": 834
+  },
+  {
+   "texto": "Cuadro N° 25:",
+   "confianza": 0.9882,
+   "x0": 530,
+   "y0": 886,
+   "x1": 660,
+   "y1": 912
+  },
+  {
+   "texto": "PERÚ: MUERTOS EN CONFLICTOS SOCIALES, MARZO 2025-26",
+   "confianza": 0.9828,
+   "x0": 321,
+   "y0": 910,
+   "x1": 869,
+   "y1": 939
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9997,
+   "x0": 509,
+   "y0": 939,
+   "x1": 683,
+   "y1": 965
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 474,
+   "y0": 970,
+   "x1": 526,
+   "y1": 996
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 883,
+   "y0": 965,
+   "x1": 937,
+   "y1": 991
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 317,
+   "y0": 1000,
+   "x1": 370,
+   "y1": 1030
+  },
+  {
+   "texto": "Jun",
+   "confianza": 1.0,
+   "x0": 385,
+   "y0": 1002,
+   "x1": 428,
+   "y1": 1029
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9998,
+   "x0": 452,
+   "y0": 1001,
+   "x1": 486,
+   "y1": 1027
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 509,
+   "y0": 1001,
+   "x1": 554,
+   "y1": 1028
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "x0": 574,
+   "y0": 999,
+   "x1": 616,
+   "y1": 1026
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9995,
+   "x0": 637,
+   "y0": 998,
+   "x1": 679,
+   "y1": 1025
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9999,
+   "x0": 697,
+   "y0": 998,
+   "x1": 743,
+   "y1": 1024
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9998,
+   "x0": 763,
+   "y0": 997,
+   "x1": 803,
+   "y1": 1023
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9998,
+   "x0": 824,
+   "y0": 997,
+   "x1": 866,
+   "y1": 1021
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9998,
+   "x0": 884,
+   "y0": 995,
+   "x1": 928,
+   "y1": 1022
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 949,
+   "y0": 994,
+   "x1": 997,
+   "y1": 1020
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 195,
+   "y0": 1006,
+   "x1": 241,
+   "y1": 1029
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 262,
+   "y0": 1004,
+   "x1": 302,
+   "y1": 1028
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9998,
+   "x0": 456,
+   "y0": 1029,
+   "x1": 482,
+   "y1": 1056
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9999,
+   "x0": 646,
+   "y0": 1029,
+   "x1": 669,
+   "y1": 1053
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 709,
+   "y0": 1028,
+   "x1": 731,
+   "y1": 1052
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9999,
+   "x0": 965,
+   "y0": 1026,
+   "x1": 984,
+   "y1": 1047
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9769,
+   "x0": 192,
+   "y0": 1062,
+   "x1": 456,
+   "y1": 1085
+  },
+  {
+   "texto": "9.3 ACTUACIONES DEFENSORIALES",
+   "confianza": 0.9977,
+   "x0": 124,
+   "y0": 1120,
+   "x1": 509,
+   "y1": 1147
+  },
+  {
+   "texto": "Durante el mes la Defensoría del Pueblo realizó 292 actuaciones defensoriales, de las cuales 216",
+   "confianza": 0.9788,
+   "x0": 166,
+   "y0": 1165,
+   "x1": 1074,
+   "y1": 1199
+  },
+  {
+   "texto": "corresponden a acciones de supervisión preventiva, 73 a intermediación, 2 a acciones humanitarias",
+   "confianza": 0.9939,
+   "x0": 165,
+   "y0": 1188,
+   "x1": 1074,
+   "y1": 1224
+  },
+  {
+   "texto": "y 3 a acciones de defensa legal",
+   "confianza": 0.9958,
+   "x0": 164,
+   "y0": 1222,
+   "x1": 458,
+   "y1": 1249
+  },
+  {
+   "texto": "Cuadro N.° 26:",
+   "confianza": 0.9782,
+   "x0": 532,
+   "y0": 1272,
+   "x1": 669,
+   "y1": 1298
+  },
+  {
+   "texto": "PERÚ: ACTUACIONES DEFENSORIALES EN CONFLICTOS SOCIALES,",
+   "confianza": 0.993,
+   "x0": 308,
+   "y0": 1296,
+   "x1": 891,
+   "y1": 1325
+  },
+  {
+   "texto": "SEGÚN TIPO, MARZO 2026",
+   "confianza": 0.9989,
+   "x0": 478,
+   "y0": 1325,
+   "x1": 723,
+   "y1": 1349
+  },
+  {
+   "texto": "(Número de actuaciones)",
+   "confianza": 0.9998,
+   "x0": 486,
+   "y0": 1350,
+   "x1": 716,
+   "y1": 1377
+  },
+  {
+   "texto": "Tipo de intervención",
+   "confianza": 0.978,
+   "x0": 455,
+   "y0": 1379,
+   "x1": 639,
+   "y1": 1406
+  },
+  {
+   "texto": "Cantidad",
+   "confianza": 1.0,
+   "x0": 782,
+   "y0": 1377,
+   "x1": 866,
+   "y1": 1402
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 327,
+   "y0": 1411,
+   "x1": 395,
+   "y1": 1439
+  },
+  {
+   "texto": "292",
+   "confianza": 1.0,
+   "x0": 804,
+   "y0": 1408,
+   "x1": 844,
+   "y1": 1432
+  },
+  {
+   "texto": "Supervisión preventiva",
+   "confianza": 0.9999,
+   "x0": 329,
+   "y0": 1442,
+   "x1": 540,
+   "y1": 1470
+  },
+  {
+   "texto": "214",
+   "confianza": 1.0,
+   "x0": 803,
+   "y0": 1437,
+   "x1": 846,
+   "y1": 1464
+  },
+  {
+   "texto": "Pedidos de acceso a la información.",
+   "confianza": 0.9994,
+   "x0": 329,
+   "y0": 1472,
+   "x1": 646,
+   "y1": 1498
+  },
+  {
+   "texto": "57",
+   "confianza": 1.0,
+   "x0": 808,
+   "y0": 1469,
+   "x1": 840,
+   "y1": 1495
+  },
+  {
+   "texto": "Visitas de inspección.",
+   "confianza": 0.9999,
+   "x0": 330,
+   "y0": 1503,
+   "x1": 521,
+   "y1": 1529
+  },
+  {
+   "texto": "13",
+   "confianza": 1.0,
+   "x0": 810,
+   "y0": 1498,
+   "x1": 840,
+   "y1": 1525
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD- DEFENSORÍA DEL PUEBLO 93",
+   "confianza": 0.9854,
+   "x0": 148,
+   "y0": 1568,
+   "x1": 1094,
+   "y1": 1605
+  }
+ ]
+}

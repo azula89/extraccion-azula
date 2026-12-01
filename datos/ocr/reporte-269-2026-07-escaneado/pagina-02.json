@@ -1,0 +1,1417 @@
+{
+ "pdf": "reporte-269-2026-07-escaneado.pdf",
+ "pagina": 2,
+ "escala": 2,
+ "ancho": 1191,
+ "alto": 1684,
+ "cajas": [
+  {
+   "texto": "Reporte Mensual de Conflictos Sociales N.° 269 - JULIO 2026",
+   "confianza": 0.9819,
+   "x0": 629,
+   "y0": 74,
+   "x1": 1065,
+   "y1": 101
+  },
+  {
+   "texto": "A continuación, el detalle de competencias, por tipo de conflicto:",
+   "confianza": 0.9928,
+   "x0": 151,
+   "y0": 134,
+   "x1": 746,
+   "y1": 162
+  },
+  {
+   "texto": "Cuadro N° 7:",
+   "confianza": 0.988,
+   "x0": 549,
+   "y0": 199,
+   "x1": 671,
+   "y1": 227
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES POR AUTORIDAD COMPETENTE, SEGÚN TIPO, JULIO 2026",
+   "confianza": 0.9863,
+   "x0": 216,
+   "y0": 225,
+   "x1": 1004,
+   "y1": 255
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9887,
+   "x0": 522,
+   "y0": 255,
+   "x1": 698,
+   "y1": 282
+  },
+  {
+   "texto": "Org.",
+   "confianza": 0.9997,
+   "x0": 842,
+   "y0": 300,
+   "x1": 883,
+   "y1": 327
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 1.0,
+   "x0": 546,
+   "y0": 315,
+   "x1": 628,
+   "y1": 339
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 0.9999,
+   "x0": 640,
+   "y0": 316,
+   "x1": 720,
+   "y1": 337
+  },
+  {
+   "texto": "Gobierno",
+   "confianza": 1.0,
+   "x0": 728,
+   "y0": 315,
+   "x1": 809,
+   "y1": 336
+  },
+  {
+   "texto": "Poder",
+   "confianza": 1.0,
+   "x0": 934,
+   "y0": 311,
+   "x1": 992,
+   "y1": 336
+  },
+  {
+   "texto": "Poder",
+   "confianza": 0.9998,
+   "x0": 1041,
+   "y0": 309,
+   "x1": 1097,
+   "y1": 334
+  },
+  {
+   "texto": "Tipo",
+   "confianza": 1.0,
+   "x0": 185,
+   "y0": 327,
+   "x1": 235,
+   "y1": 357
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 361,
+   "y0": 326,
+   "x1": 427,
+   "y1": 351
+  },
+  {
+   "texto": "%",
+   "confianza": 0.9949,
+   "x0": 477,
+   "y0": 328,
+   "x1": 499,
+   "y1": 351
+  },
+  {
+   "texto": "Const.",
+   "confianza": 0.9999,
+   "x0": 835,
+   "y0": 324,
+   "x1": 890,
+   "y1": 349
+  },
+  {
+   "texto": "nacional",
+   "confianza": 0.9998,
+   "x0": 550,
+   "y0": 341,
+   "x1": 623,
+   "y1": 362
+  },
+  {
+   "texto": "regional",
+   "confianza": 0.9999,
+   "x0": 643,
+   "y0": 339,
+   "x1": 716,
+   "y1": 363
+  },
+  {
+   "texto": "local",
+   "confianza": 0.9988,
+   "x0": 746,
+   "y0": 339,
+   "x1": 792,
+   "y1": 361
+  },
+  {
+   "texto": "Legislativo",
+   "confianza": 0.9998,
+   "x0": 917,
+   "y0": 337,
+   "x1": 1008,
+   "y1": 360
+  },
+  {
+   "texto": "Judicial",
+   "confianza": 0.9999,
+   "x0": 1036,
+   "y0": 334,
+   "x1": 1102,
+   "y1": 358
+  },
+  {
+   "texto": "Autónomo",
+   "confianza": 0.9997,
+   "x0": 819,
+   "y0": 351,
+   "x1": 908,
+   "y1": 371
+  },
+  {
+   "texto": "TOTAL",
+   "confianza": 1.0,
+   "x0": 72,
+   "y0": 392,
+   "x1": 139,
+   "y1": 417
+  },
+  {
+   "texto": "191",
+   "confianza": 1.0,
+   "x0": 376,
+   "y0": 389,
+   "x1": 415,
+   "y1": 413
+  },
+  {
+   "texto": "100.0%",
+   "confianza": 1.0,
+   "x0": 453,
+   "y0": 388,
+   "x1": 526,
+   "y1": 413
+  },
+  {
+   "texto": "122",
+   "confianza": 1.0,
+   "x0": 566,
+   "y0": 386,
+   "x1": 609,
+   "y1": 413
+  },
+  {
+   "texto": "50",
+   "confianza": 1.0,
+   "x0": 665,
+   "y0": 386,
+   "x1": 697,
+   "y1": 412
+  },
+  {
+   "texto": "14",
+   "confianza": 1.0,
+   "x0": 754,
+   "y0": 385,
+   "x1": 786,
+   "y1": 411
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 853,
+   "y0": 385,
+   "x1": 874,
+   "y1": 410
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9996,
+   "x0": 954,
+   "y0": 383,
+   "x1": 975,
+   "y1": 409
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9967,
+   "x0": 1061,
+   "y0": 384,
+   "x1": 1080,
+   "y1": 408
+  },
+  {
+   "texto": "94",
+   "confianza": 0.9925,
+   "x0": 380,
+   "y0": 419,
+   "x1": 411,
+   "y1": 444
+  },
+  {
+   "texto": "49.2%",
+   "confianza": 1.0,
+   "x0": 459,
+   "y0": 418,
+   "x1": 520,
+   "y1": 444
+  },
+  {
+   "texto": "75",
+   "confianza": 1.0,
+   "x0": 571,
+   "y0": 418,
+   "x1": 603,
+   "y1": 443
+  },
+  {
+   "texto": "16",
+   "confianza": 1.0,
+   "x0": 666,
+   "y0": 417,
+   "x1": 697,
+   "y1": 443
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "x0": 758,
+   "y0": 417,
+   "x1": 781,
+   "y1": 442
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9977,
+   "x0": 854,
+   "y0": 415,
+   "x1": 875,
+   "y1": 441
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9962,
+   "x0": 954,
+   "y0": 415,
+   "x1": 975,
+   "y1": 440
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9951,
+   "x0": 1060,
+   "y0": 413,
+   "x1": 1081,
+   "y1": 438
+  },
+  {
+   "texto": "Socioambiental",
+   "confianza": 0.9999,
+   "x0": 73,
+   "y0": 421,
+   "x1": 218,
+   "y1": 447
+  },
+  {
+   "texto": "33",
+   "confianza": 1.0,
+   "x0": 380,
+   "y0": 450,
+   "x1": 411,
+   "y1": 476
+  },
+  {
+   "texto": "17.3%",
+   "confianza": 1.0,
+   "x0": 459,
+   "y0": 449,
+   "x1": 520,
+   "y1": 475
+  },
+  {
+   "texto": "32",
+   "confianza": 1.0,
+   "x0": 572,
+   "y0": 449,
+   "x1": 603,
+   "y1": 474
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9981,
+   "x0": 670,
+   "y0": 448,
+   "x1": 693,
+   "y1": 472
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9967,
+   "x0": 759,
+   "y0": 447,
+   "x1": 782,
+   "y1": 472
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9981,
+   "x0": 854,
+   "y0": 446,
+   "x1": 875,
+   "y1": 471
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 955,
+   "y0": 445,
+   "x1": 976,
+   "y1": 470
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9933,
+   "x0": 1061,
+   "y0": 444,
+   "x1": 1082,
+   "y1": 469
+  },
+  {
+   "texto": "Asuntos de gobierno nacional",
+   "confianza": 0.9994,
+   "x0": 75,
+   "y0": 452,
+   "x1": 343,
+   "y1": 478
+  },
+  {
+   "texto": "Asuntos de gobierno local",
+   "confianza": 0.9998,
+   "x0": 75,
+   "y0": 483,
+   "x1": 310,
+   "y1": 507
+  },
+  {
+   "texto": "18",
+   "confianza": 1.0,
+   "x0": 381,
+   "y0": 481,
+   "x1": 412,
+   "y1": 506
+  },
+  {
+   "texto": "9.4%",
+   "confianza": 1.0,
+   "x0": 464,
+   "y0": 480,
+   "x1": 516,
+   "y1": 505
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9988,
+   "x0": 577,
+   "y0": 479,
+   "x1": 599,
+   "y1": 504
+  },
+  {
+   "texto": "18",
+   "confianza": 1.0,
+   "x0": 666,
+   "y0": 478,
+   "x1": 698,
+   "y1": 503
+  },
+  {
+   "texto": "0",
+   "confianza": 0.998,
+   "x0": 759,
+   "y0": 477,
+   "x1": 782,
+   "y1": 501
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9974,
+   "x0": 854,
+   "y0": 476,
+   "x1": 876,
+   "y1": 500
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9987,
+   "x0": 955,
+   "y0": 475,
+   "x1": 976,
+   "y1": 500
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9932,
+   "x0": 1061,
+   "y0": 475,
+   "x1": 1082,
+   "y1": 499
+  },
+  {
+   "texto": "Asuntos de gobierno regional",
+   "confianza": 0.9957,
+   "x0": 76,
+   "y0": 512,
+   "x1": 340,
+   "y1": 538
+  },
+  {
+   "texto": "12",
+   "confianza": 1.0,
+   "x0": 381,
+   "y0": 511,
+   "x1": 412,
+   "y1": 536
+  },
+  {
+   "texto": "6.3%",
+   "confianza": 0.9999,
+   "x0": 466,
+   "y0": 511,
+   "x1": 516,
+   "y1": 534
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9986,
+   "x0": 577,
+   "y0": 509,
+   "x1": 599,
+   "y1": 534
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9966,
+   "x0": 671,
+   "y0": 508,
+   "x1": 693,
+   "y1": 533
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "x0": 755,
+   "y0": 506,
+   "x1": 787,
+   "y1": 533
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9998,
+   "x0": 854,
+   "y0": 506,
+   "x1": 876,
+   "y1": 531
+  },
+  {
+   "texto": "0",
+   "confianza": 0.99,
+   "x0": 955,
+   "y0": 505,
+   "x1": 976,
+   "y1": 530
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9973,
+   "x0": 1061,
+   "y0": 505,
+   "x1": 1082,
+   "y1": 529
+  },
+  {
+   "texto": "Comunal",
+   "confianza": 1.0,
+   "x0": 76,
+   "y0": 544,
+   "x1": 162,
+   "y1": 568
+  },
+  {
+   "texto": "11",
+   "confianza": 1.0,
+   "x0": 382,
+   "y0": 541,
+   "x1": 412,
+   "y1": 566
+  },
+  {
+   "texto": "5.8%",
+   "confianza": 1.0,
+   "x0": 465,
+   "y0": 539,
+   "x1": 517,
+   "y1": 565
+  },
+  {
+   "texto": "6",
+   "confianza": 0.9999,
+   "x0": 578,
+   "y0": 538,
+   "x1": 600,
+   "y1": 564
+  },
+  {
+   "texto": "3",
+   "confianza": 1.0,
+   "x0": 671,
+   "y0": 538,
+   "x1": 693,
+   "y1": 563
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9868,
+   "x0": 759,
+   "y0": 537,
+   "x1": 783,
+   "y1": 562
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9999,
+   "x0": 855,
+   "y0": 537,
+   "x1": 876,
+   "y1": 561
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9983,
+   "x0": 955,
+   "y0": 535,
+   "x1": 976,
+   "y1": 560
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9964,
+   "x0": 1062,
+   "y0": 535,
+   "x1": 1083,
+   "y1": 559
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "x0": 382,
+   "y0": 571,
+   "x1": 412,
+   "y1": 597
+  },
+  {
+   "texto": "5.2%",
+   "confianza": 1.0,
+   "x0": 465,
+   "y0": 570,
+   "x1": 517,
+   "y1": 596
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9999,
+   "x0": 577,
+   "y0": 570,
+   "x1": 600,
+   "y1": 595
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "x0": 671,
+   "y0": 569,
+   "x1": 693,
+   "y1": 593
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9988,
+   "x0": 759,
+   "y0": 568,
+   "x1": 783,
+   "y1": 592
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9966,
+   "x0": 855,
+   "y0": 566,
+   "x1": 876,
+   "y1": 592
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9972,
+   "x0": 955,
+   "y0": 567,
+   "x1": 976,
+   "y1": 591
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9966,
+   "x0": 1062,
+   "y0": 565,
+   "x1": 1083,
+   "y1": 590
+  },
+  {
+   "texto": "Otros asuntos",
+   "confianza": 0.9998,
+   "x0": 78,
+   "y0": 576,
+   "x1": 205,
+   "y1": 597
+  },
+  {
+   "texto": "Demarcación territorial",
+   "confianza": 0.9999,
+   "x0": 78,
+   "y0": 605,
+   "x1": 288,
+   "y1": 626
+  },
+  {
+   "texto": "7",
+   "confianza": 0.9999,
+   "x0": 387,
+   "y0": 601,
+   "x1": 408,
+   "y1": 625
+  },
+  {
+   "texto": "3.7%",
+   "confianza": 1.0,
+   "x0": 465,
+   "y0": 600,
+   "x1": 517,
+   "y1": 626
+  },
+  {
+   "texto": "3",
+   "confianza": 0.9999,
+   "x0": 578,
+   "y0": 600,
+   "x1": 600,
+   "y1": 625
+  },
+  {
+   "texto": "4",
+   "confianza": 0.9999,
+   "x0": 672,
+   "y0": 598,
+   "x1": 693,
+   "y1": 623
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9972,
+   "x0": 760,
+   "y0": 597,
+   "x1": 782,
+   "y1": 622
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9989,
+   "x0": 857,
+   "y0": 597,
+   "x1": 876,
+   "y1": 621
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9974,
+   "x0": 957,
+   "y0": 596,
+   "x1": 976,
+   "y1": 620
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9977,
+   "x0": 1064,
+   "y0": 596,
+   "x1": 1083,
+   "y1": 620
+  },
+  {
+   "texto": "Laboral",
+   "confianza": 1.0,
+   "x0": 76,
+   "y0": 633,
+   "x1": 150,
+   "y1": 658
+  },
+  {
+   "texto": "6",
+   "confianza": 0.9998,
+   "x0": 387,
+   "y0": 631,
+   "x1": 408,
+   "y1": 655
+  },
+  {
+   "texto": "3.1%",
+   "confianza": 0.9999,
+   "x0": 466,
+   "y0": 630,
+   "x1": 518,
+   "y1": 655
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 580,
+   "y0": 631,
+   "x1": 599,
+   "y1": 652
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 672,
+   "y0": 629,
+   "x1": 693,
+   "y1": 653
+  },
+  {
+   "texto": "1",
+   "confianza": 0.9997,
+   "x0": 761,
+   "y0": 628,
+   "x1": 783,
+   "y1": 653
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9945,
+   "x0": 856,
+   "y0": 627,
+   "x1": 877,
+   "y1": 651
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9963,
+   "x0": 957,
+   "y0": 627,
+   "x1": 976,
+   "y1": 650
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9926,
+   "x0": 1064,
+   "y0": 627,
+   "x1": 1082,
+   "y1": 648
+  },
+  {
+   "texto": "Cultivo ilegal de coca",
+   "confianza": 0.9974,
+   "x0": 78,
+   "y0": 663,
+   "x1": 268,
+   "y1": 687
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9972,
+   "x0": 387,
+   "y0": 660,
+   "x1": 408,
+   "y1": 685
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "x0": 466,
+   "y0": 659,
+   "x1": 518,
+   "y1": 685
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9981,
+   "x0": 579,
+   "y0": 659,
+   "x1": 601,
+   "y1": 683
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9982,
+   "x0": 673,
+   "y0": 658,
+   "x1": 694,
+   "y1": 683
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9984,
+   "x0": 761,
+   "y0": 657,
+   "x1": 783,
+   "y1": 681
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9984,
+   "x0": 856,
+   "y0": 656,
+   "x1": 877,
+   "y1": 681
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9978,
+   "x0": 955,
+   "y0": 655,
+   "x1": 976,
+   "y1": 679
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9977,
+   "x0": 1064,
+   "y0": 655,
+   "x1": 1083,
+   "y1": 679
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9945,
+   "x0": 386,
+   "y0": 691,
+   "x1": 408,
+   "y1": 716
+  },
+  {
+   "texto": "0.0%",
+   "confianza": 1.0,
+   "x0": 466,
+   "y0": 689,
+   "x1": 519,
+   "y1": 715
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9967,
+   "x0": 578,
+   "y0": 689,
+   "x1": 602,
+   "y1": 714
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9959,
+   "x0": 673,
+   "y0": 687,
+   "x1": 694,
+   "y1": 713
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9958,
+   "x0": 760,
+   "y0": 687,
+   "x1": 783,
+   "y1": 713
+  },
+  {
+   "texto": "0",
+   "confianza": 0.995,
+   "x0": 856,
+   "y0": 686,
+   "x1": 878,
+   "y1": 712
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9975,
+   "x0": 956,
+   "y0": 685,
+   "x1": 977,
+   "y1": 710
+  },
+  {
+   "texto": "0",
+   "confianza": 0.9944,
+   "x0": 1063,
+   "y0": 684,
+   "x1": 1084,
+   "y1": 710
+  },
+  {
+   "texto": "Electoral",
+   "confianza": 1.0,
+   "x0": 77,
+   "y0": 694,
+   "x1": 162,
+   "y1": 718
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo-ACSGO.",
+   "confianza": 0.9955,
+   "x0": 77,
+   "y0": 719,
+   "x1": 336,
+   "y1": 741
+  },
+  {
+   "texto": "3.3 CONFLICTOS SOCIALES NUEVOS",
+   "confianza": 0.9975,
+   "x0": 116,
+   "y0": 766,
+   "x1": 511,
+   "y1": 792
+  },
+  {
+   "texto": "Durante el mes se registraron 6 conflictos nuevos. A continuación, se presenta la frecuencia",
+   "confianza": 0.9981,
+   "x0": 158,
+   "y0": 798,
+   "x1": 1071,
+   "y1": 829
+  },
+  {
+   "texto": "mensual del último año:",
+   "confianza": 0.9994,
+   "x0": 160,
+   "y0": 832,
+   "x1": 384,
+   "y1": 853
+  },
+  {
+   "texto": "Cuadro N° 8:",
+   "confianza": 0.978,
+   "x0": 535,
+   "y0": 906,
+   "x1": 655,
+   "y1": 933
+  },
+  {
+   "texto": "PERÚ: CONFLICTOS SOCIALES NUEVOS REGISTRADOS, POR MES, JULIO 2025-26",
+   "confianza": 0.9908,
+   "x0": 238,
+   "y0": 931,
+   "x1": 953,
+   "y1": 959
+  },
+  {
+   "texto": "(Número de casos)",
+   "confianza": 0.9998,
+   "x0": 509,
+   "y0": 960,
+   "x1": 683,
+   "y1": 986
+  },
+  {
+   "texto": "2025",
+   "confianza": 1.0,
+   "x0": 349,
+   "y0": 998,
+   "x1": 399,
+   "y1": 1021
+  },
+  {
+   "texto": "2026",
+   "confianza": 1.0,
+   "x0": 759,
+   "y0": 993,
+   "x1": 812,
+   "y1": 1019
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9996,
+   "x0": 200,
+   "y0": 1027,
+   "x1": 234,
+   "y1": 1052
+  },
+  {
+   "texto": "Ago",
+   "confianza": 0.9999,
+   "x0": 258,
+   "y0": 1027,
+   "x1": 303,
+   "y1": 1054
+  },
+  {
+   "texto": "Set",
+   "confianza": 0.9999,
+   "x0": 324,
+   "y0": 1027,
+   "x1": 363,
+   "y1": 1052
+  },
+  {
+   "texto": "Oct",
+   "confianza": 0.9996,
+   "x0": 387,
+   "y0": 1026,
+   "x1": 427,
+   "y1": 1050
+  },
+  {
+   "texto": "Nov",
+   "confianza": 0.9997,
+   "x0": 446,
+   "y0": 1025,
+   "x1": 493,
+   "y1": 1051
+  },
+  {
+   "texto": "Dic",
+   "confianza": 0.9999,
+   "x0": 515,
+   "y0": 1025,
+   "x1": 551,
+   "y1": 1050
+  },
+  {
+   "texto": "Ene",
+   "confianza": 0.9998,
+   "x0": 574,
+   "y0": 1025,
+   "x1": 616,
+   "y1": 1049
+  },
+  {
+   "texto": "Feb",
+   "confianza": 0.9999,
+   "x0": 637,
+   "y0": 1023,
+   "x1": 679,
+   "y1": 1050
+  },
+  {
+   "texto": "Mar",
+   "confianza": 0.9999,
+   "x0": 696,
+   "y0": 1020,
+   "x1": 746,
+   "y1": 1049
+  },
+  {
+   "texto": "Abr",
+   "confianza": 1.0,
+   "x0": 763,
+   "y0": 1023,
+   "x1": 805,
+   "y1": 1047
+  },
+  {
+   "texto": "May",
+   "confianza": 0.9999,
+   "x0": 820,
+   "y0": 1019,
+   "x1": 873,
+   "y1": 1049
+  },
+  {
+   "texto": "Jun",
+   "confianza": 0.9999,
+   "x0": 888,
+   "y0": 1019,
+   "x1": 929,
+   "y1": 1047
+  },
+  {
+   "texto": "Jul",
+   "confianza": 0.9997,
+   "x0": 956,
+   "y0": 1021,
+   "x1": 989,
+   "y1": 1046
+  },
+  {
+   "texto": "8",
+   "confianza": 0.9999,
+   "x0": 207,
+   "y0": 1056,
+   "x1": 228,
+   "y1": 1080
+  },
+  {
+   "texto": "6",
+   "confianza": 0.9999,
+   "x0": 271,
+   "y0": 1054,
+   "x1": 292,
+   "y1": 1079
+  },
+  {
+   "texto": "15",
+   "confianza": 1.0,
+   "x0": 328,
+   "y0": 1054,
+   "x1": 359,
+   "y1": 1080
+  },
+  {
+   "texto": "11",
+   "confianza": 0.9999,
+   "x0": 391,
+   "y0": 1053,
+   "x1": 421,
+   "y1": 1079
+  },
+  {
+   "texto": "10",
+   "confianza": 0.9999,
+   "x0": 452,
+   "y0": 1051,
+   "x1": 487,
+   "y1": 1081
+  },
+  {
+   "texto": "10",
+   "confianza": 1.0,
+   "x0": 516,
+   "y0": 1052,
+   "x1": 548,
+   "y1": 1078
+  },
+  {
+   "texto": "7",
+   "confianza": 0.9999,
+   "x0": 584,
+   "y0": 1052,
+   "x1": 607,
+   "y1": 1076
+  },
+  {
+   "texto": "8",
+   "confianza": 1.0,
+   "x0": 647,
+   "y0": 1052,
+   "x1": 669,
+   "y1": 1076
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9996,
+   "x0": 710,
+   "y0": 1051,
+   "x1": 732,
+   "y1": 1076
+  },
+  {
+   "texto": "2",
+   "confianza": 0.9998,
+   "x0": 774,
+   "y0": 1051,
+   "x1": 796,
+   "y1": 1075
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 835,
+   "y0": 1050,
+   "x1": 858,
+   "y1": 1074
+  },
+  {
+   "texto": "6",
+   "confianza": 0.9999,
+   "x0": 898,
+   "y0": 1050,
+   "x1": 920,
+   "y1": 1074
+  },
+  {
+   "texto": "4",
+   "confianza": 1.0,
+   "x0": 964,
+   "y0": 1051,
+   "x1": 983,
+   "y1": 1071
+  },
+  {
+   "texto": "Fuente: Defensoría del Pueblo - ACSGO.",
+   "confianza": 0.9903,
+   "x0": 189,
+   "y0": 1087,
+   "x1": 456,
+   "y1": 1108
+  },
+  {
+   "texto": "N.°",
+   "confianza": 0.9417,
+   "x0": 110,
+   "y0": 1249,
+   "x1": 141,
+   "y1": 1270
+  },
+  {
+   "texto": "Lugar",
+   "confianza": 0.9998,
+   "x0": 229,
+   "y0": 1249,
+   "x1": 282,
+   "y1": 1272
+  },
+  {
+   "texto": "Caso",
+   "confianza": 0.9999,
+   "x0": 700,
+   "y0": 1244,
+   "x1": 746,
+   "y1": 1266
+  },
+  {
+   "texto": "Tipo de conflicto: Laboral",
+   "confianza": 0.9943,
+   "x0": 633,
+   "y0": 1288,
+   "x1": 825,
+   "y1": 1310
+  },
+  {
+   "texto": "El 2 de julio se reportó una protesta de docentes contratados del año 2025 que exigen el pago",
+   "confianza": 0.9889,
+   "x0": 377,
+   "y0": 1309,
+   "x1": 1060,
+   "y1": 1335
+  },
+  {
+   "texto": "Áncash",
+   "confianza": 0.9998,
+   "x0": 237,
+   "y0": 1338,
+   "x1": 299,
+   "y1": 1363
+  },
+  {
+   "texto": "de su CTS. Al respecto, el área de planillas de la UGEL Santa informó que en marzo solicitó al",
+   "confianza": 0.9849,
+   "x0": 378,
+   "y0": 1329,
+   "x1": 1047,
+   "y1": 1355
+  },
+  {
+   "texto": "1.",
+   "confianza": 0.9991,
+   "x0": 116,
+   "y0": 1358,
+   "x1": 139,
+   "y1": 1381
+  },
+  {
+   "texto": "Provincia de Santa",
+   "confianza": 0.9994,
+   "x0": 199,
+   "y0": 1362,
+   "x1": 337,
+   "y1": 1382
+  },
+  {
+   "texto": "MINEDU la gestión de créditos presupuestales ante el MEF para cumplir con los 520 docentes",
+   "confianza": 0.9847,
+   "x0": 377,
+   "y0": 1351,
+   "x1": 1056,
+   "y1": 1377
+  },
+  {
+   "texto": "afectados. El MiNEDU respondió que viene gestionando una demanda adicional de recursos",
+   "confianza": 0.9883,
+   "x0": 378,
+   "y0": 1373,
+   "x1": 1046,
+   "y1": 1399
+  },
+  {
+   "texto": "mediante la Hoja de Ruta N° 53338-2026 y que reiteró el pedido al MEF a través del Oficio N*",
+   "confianza": 0.9871,
+   "x0": 378,
+   "y0": 1395,
+   "x1": 1052,
+   "y1": 1421
+  },
+  {
+   "texto": "1279-2026 (Hoja de Ruta N* 97272-2026), sin obtener respuesta hasta la fecha.",
+   "confianza": 0.9799,
+   "x0": 378,
+   "y0": 1417,
+   "x1": 954,
+   "y1": 1442
+  },
+  {
+   "texto": "Áncash",
+   "confianza": 0.9994,
+   "x0": 238,
+   "y0": 1469,
+   "x1": 300,
+   "y1": 1493
+  },
+  {
+   "texto": "Tipo de conflicto: Asuntos de gobierno regional",
+   "confianza": 0.9997,
+   "x0": 553,
+   "y0": 1461,
+   "x1": 907,
+   "y1": 1484
+  },
+  {
+   "texto": "2.",
+   "confianza": 0.9992,
+   "x0": 117,
+   "y0": 1487,
+   "x1": 141,
+   "y1": 1512
+  },
+  {
+   "texto": "Provincia de Huarmey",
+   "confianza": 0.9999,
+   "x0": 187,
+   "y0": 1494,
+   "x1": 351,
+   "y1": 1514
+  },
+  {
+   "texto": "El reconocimiento formal de la Comunidad Campesina de Bernapuquio mediante la Resolución",
+   "confianza": 0.9885,
+   "x0": 378,
+   "y0": 1481,
+   "x1": 1067,
+   "y1": 1506
+  },
+  {
+   "texto": "Directoral N.\" 059-2024-GRA generó una disputa territorial en los distritos de Culebras y Huarmey.",
+   "confianza": 0.9894,
+   "x0": 379,
+   "y0": 1503,
+   "x1": 1081,
+   "y1": 1529
+  },
+  {
+   "texto": "ADJUNTÍA PARA LA PREVENCIÓN DE CONFLICTOS SOCIALES Y LA GOBERNABILIDAD- DEFENSORÍA DEL PUEBLO 39",
+   "confianza": 0.9927,
+   "x0": 143,
+   "y0": 1574,
+   "x1": 1092,
+   "y1": 1606
+  }
+ ]
+}

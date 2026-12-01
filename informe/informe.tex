@@ -1,0 +1,129 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=1.2em}
+\captionsetup{font=small,labelfont=bf,skip=3pt}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.05}
+
+\title{\vspace{-1.6cm}Conflictos sociales en el Perú y su eco en la radio de Huánuco\\
+\large Extracción de datos de reportes escaneados y de radio en vivo, agosto 2025 -- julio 2026}
+\author{Juan Azula}
+\date{30 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.8cm}
+
+\section{Pregunta}
+¿Cómo evolucionaron los conflictos sociales registrados por la Defensoría del Pueblo entre agosto de
+2025 y julio de 2026 y, en particular, en Huánuco? ¿Se escuchan estos temas en las radios locales de
+ese departamento?
+
+\section{Fuentes y cómo se extrajeron}
+\textbf{Defensoría del Pueblo.} Diez \emph{Reportes Mensuales de Conflictos Sociales} (N.\textsuperscript{os}
+258 a 269), en PDF escaneado de 5 páginas cada uno: 50 páginas y 80 cuadros. Faltan noviembre de 2025
+y enero de 2026. Las páginas se convirtieron en imagen (144 ppp) y se leyeron con \textbf{PaddleOCR}
+(modelos PP-OCRv6 \emph{small}, en CPU y en 3 procesos paralelos). Un script reconstruye cada cuadro a
+partir de las coordenadas del texto: empareja los cuadros entre meses por su \emph{título} (el número
+cambia de un mes a otro) y asigna cada valor a la columna más cercana. Resultado: un CSV por cada uno de
+los 6 cuadros presentes en los diez meses, con una columna \texttt{mes}. Otro script comprueba que las
+filas sumen el TOTAL, que estén todas las categorías y que los nombres coincidan entre meses.
+
+\textbf{Radios de Huánuco.} Del catálogo \texttt{radios.csv} (348 radios, proyecto Tremor) se tomaron
+las 5 de Huánuco que respondieron en la prueba del 30 de noviembre. Se grabaron 3 minutos de las cinco a
+la vez (30/11/2026, 20:55), se transcribieron con \textbf{Whisper} (\texttt{faster-whisper}
+\emph{small}, CPU) y cada tramo se clasificó a mano (noticia, anuncio, publicidad, música o ruido). Las
+citas se copian literalmente de la transcripción.
+
+\section{Datos}
+\begin{table}[h]
+\centering\small
+\caption{Conflictos sociales registrados por la Defensoría del Pueblo, por mes (número de casos)}
+\label{tab:defensoria}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Mes & Total & Activos & Latentes & Socioamb. & Minería & Hidrocarb. & Nuevos & Huánuco \\
+\midrule
+Ago 2025 & 195 & 148 & 47 & 98 & 59\rlap{$^a$} & 30\rlap{$^a$} & 6  & 6 \\
+Set 2025 & 199 & 160 & 39 & 98 & 60 & 25 & 15 & 6 \\
+Oct 2025 & 197 & 166 & 31 & 97 & 60 & 24 & 11 & 8 \\
+Dic 2025 & 204 & 164 & 40 & 101 & 62 & 23 & 10 & 9 \\
+Feb 2026 & 192 & 165 & 27 & 98 & 65 & 16 & 8  & 9 \\
+Mar 2026 & 193 & 161 & 32 & 98 & 65 & 16 & 2  & 8 \\
+Abr 2026 & 190 & 159 & 31 & 97 & 64 & 17 & 2  & 8 \\
+May 2026 & 195 & 153 & 42 & 98 & 64 & 17 & 8\rlap{$^b$} & 8 \\
+Jun 2026 & 197 & 151 & 46 & 96 & 61 & 18 & 6  & 8 \\
+Jul 2026 & 191 & 150 & 41 & 94 & 61 & 16 & 4  & 8 \\
+\bottomrule
+\end{tabular}\\[2pt]
+\parbox{0.92\linewidth}{\footnotesize Minería e hidrocarburos son subconjuntos de los socioambientales.
+\emph{Nuevos}: registrados en el mes. \emph{Huánuco}: casos activos y latentes en el departamento.
+$^a$~El cuadro original no suma: las actividades suman 100 y el TOTAL dice 98.
+$^b$~El reporte de julio 2026 da 4 para mayo 2026. Fuente: CSV de \texttt{datos/}, a partir de los cuadros N.\textsuperscript{os} 3, 8, 15/13 y 17/15.}
+\end{table}
+
+\begin{table}[h]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Contenido de 3 minutos de radio en vivo, Huánuco (30/11/2026, 20:55), en segundos}
+\label{tab:radios}
+\begin{tabular}{llrrrrl}
+\toprule
+Radio & Provincia & Audio & Música & Public. & Noticias & Cita literal (Whisper) \\
+\midrule
+Bethel Radio Tingo María & Leoncio Prado & 190 & 172 & 18 & 0 & «Conectate y Escucha. Betel Música.» \\
+Radio Adonai & Leoncio Prado & 186 & 186\rlap{$^c$} & 0 & 0 & --- \\
+Radio Pulsar & Ambo & 194 & 180 & 14 & 0 & «\ldots{} Pulsares, 100.5, Primer Lugar» \\
+Radio Rumba & Huánuco & 185 & 164 & 21 & 0 & «Radio Rumba está a buen asa en todo el Perú» \\
+Sonika Online & Huánuco & 190 & 190 & 0 & 0 & --- \\
+\midrule
+\textbf{Total} & & \textbf{945} & \textbf{892} & \textbf{53} & \textbf{0} & \\
+\bottomrule
+\end{tabular}\\[2pt]
+\parbox{0.92\linewidth}{\footnotesize \emph{Public.}: cuñas de la propia emisora (autopromoción). No hubo
+anuncios ni ruido. $^c$~Sin voz reconocible; no verificado de oído. Fuente: \texttt{datos/radios.csv}.}
+\end{table}
+
+\section{Hallazgo}
+El número total de conflictos se mantuvo estable (entre 190 y 204 casos) y los socioambientales
+siguieron siendo cerca de la mitad (94 a 101). Pero \textbf{su composición cambió}: los conflictos
+por hidrocarburos bajaron de 25 en setiembre de 2025 a 16 en julio de 2026 (\textminus 36\,\%), mientras que los
+mineros pasaron de 60 a entre 61 y 65, y su peso dentro de los socioambientales subió del 61\,\% al
+65\,\%. En Huánuco los casos pasaron de 6 a 8 desde octubre de 2025 (9 en diciembre y febrero). Sin embargo, en la muestra de radio no se escuchó ningún contenido informativo: el 94\,\% fue
+música y el resto, cuñas de las propias emisoras.
+
+\section{Limitaciones}
+\textbf{Errores corregidos durante el procesamiento.}
+\begin{itemize}
+\item \emph{OCR}: el modelo por defecto (\emph{medium}) tardaba 3--5 min por página; se cambió a
+\emph{small} tras comprobar que leía los cuadros igual. Se desactivó oneDNN, que hacía fallar a
+PaddlePaddle 3.3, y se fijó el orden de importación (Whisper antes que Paddle) por un conflicto de DLL.
+\item \emph{Extracción de cuadros}: (1)~la palabra «Total» del encabezado se confundía con la fila TOTAL;
+(2)~los encabezados del cuadro de autoridad competente se partían distinto cada mes y las columnas
+cambiaban de orden, por lo que ahora se alinean por nombre; (3)~un cuadro cortado al final de página
+absorbía el cuadro siguiente; (4)~los nombres de casos partidos en dos renglones se unen.
+\item \emph{Verificación}: se eliminaron falsos positivos («Huancavelica» marcado como variante de «Ica»).
+La comprobación de las grabaciones descartaba Radio Pulsar por un primer paquete de audio dañado.
+\item \emph{Transcripción}: \texttt{faster-whisper} 1.2 no funciona con PyAV 19 (se decodifica el
+audio aparte), y su filtro de voz borraba la voz sobre música; ahora se transcribe todo y se marcan
+las alucinaciones típicas («Subtítulos\ldots{} Amara.org», «Música»).
+\end{itemize}
+\textbf{Inconsistencias de las fuentes (no corregidas).} Socioambientales de agosto 2025 (p.~4): las
+actividades suman 100 y el TOTAL 98. Muertos y heridos de julio 2026 (p.~5): la fila TOTAL está en
+blanco, pero hay un caso con 7 heridos. «Multiregional», con una sola \emph{r}, en febrero 2026 (p.~1; los demás meses dicen «Multirregional»). Callao desaparece del cuadro por
+región desde abril 2026. Los conflictos nuevos de mayo 2026 valen 8 o 4 según el reporte.
+
+\textbf{Alcance.} Faltan dos meses de la serie y cada PDF trae solo 5 páginas: los cuadros mensuales de
+heridos y de muertos no están en todos los meses, y uno quedó cortado. La muestra de radio es de un
+solo día, a una hora musical y de 3 minutos por emisora; no permite concluir nada sobre la cobertura
+informativa. La clasificación de los tramos es manual y las citas conservan los errores de Whisper.
+
+\end{document}
