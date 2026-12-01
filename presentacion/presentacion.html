@@ -1,0 +1,166 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Conflictos sociales y radio de Huánuco</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Public+Sans:wght@400;600;700&display=swap">
+<style>body{margin:0;background:#3a3f45} .lienzo{transform-origin:0 0} h1,h2,h3,p{margin:0} table{border-collapse:collapse} th,td{padding:.35em .6em;border-bottom:1px solid #0002;text-align:left} th{font-weight:700} td:not(:first-child){text-align:right}
+section{width:1920px;height:1080px;position:relative;margin:0 0 20px;overflow:hidden}
+:root {
+  --ink: #1B2A3A;
+  --soft: #4A5563;
+  --light: #F6F3EC;
+  --paper: #ECE6D9;
+  --accent: #A84E14;
+  --accent-light: #F2A866;
+  --on-dark: #F6F3EC;
+  --on-dark-soft: #C9D3DC;
+}
+
+body { font-family: 'Public Sans', Arial, sans-serif; color: var(--ink); }
+
+section {
+  box-sizing: border-box;
+  padding: 128px 128px 160px;
+  background: var(--light);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+section.oscuro { background: var(--ink); color: var(--on-dark); }
+section.papel { background: var(--paper); }
+
+.ceja { font-size: 24px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); }
+section.oscuro .ceja { color: var(--accent-light); }
+
+h1, h2 { font-family: 'Libre Baskerville', Georgia, serif; font-weight: 700; color: var(--ink); line-height: 1.15; }
+h1 { font-size: 64px; }
+h2 { font-size: 44px; }
+section.oscuro h2 { color: var(--on-dark); }
+h3 { font-family: 'Public Sans', Arial, sans-serif; font-size: 30px; font-weight: 700; color: var(--ink); }
+
+.texto { font-size: 30px; line-height: 1.4; color: var(--soft); }
+section.oscuro .texto { color: var(--on-dark-soft); }
+.chico { font-size: 24px; line-height: 1.4; color: var(--soft); }
+
+.pie {
+  position: absolute; left: 128px; bottom: 64px; width: 1664px;
+  display: flex; justify-content: space-between;
+}
+.pie p { font-size: 24px; color: var(--soft); }
+section.oscuro .pie p { color: var(--on-dark-soft); }
+
+/* portada */
+.datos-portada { display: flex; gap: 48px; margin-top: 24px; }
+.dato { display: flex; flex-direction: column; gap: 4px; border-top: 4px solid var(--accent); padding-top: 16px; width: 360px; }
+.dato .num { font-family: 'Libre Baskerville', Georgia, serif; font-size: 72px; font-weight: 700; color: var(--ink); }
+.dato .lbl { font-size: 24px; color: var(--soft); }
+
+/* tabla de la Defensoría */
+.tabla-def { font-size: 26px; color: var(--ink); width: 1664px; }
+.tabla-def .acento { color: var(--accent); }
+
+/* hallazgo */
+.cifras { display: flex; gap: 64px; }
+.cifra { display: flex; flex-direction: column; gap: 12px; width: 800px; border-left: 6px solid var(--accent-light); padding-left: 32px; }
+.cifra .num { font-family: 'Libre Baskerville', Georgia, serif; font-size: 80px; font-weight: 700; color: var(--on-dark); white-space: nowrap; }
+.cifra h3 { color: var(--accent-light); }
+.cifra .texto { font-size: 28px; }
+
+/* error */
+.dos-col { display: flex; gap: 56px; }
+.col-tabla { width: 720px; display: flex; flex-direction: column; gap: 12px; }
+.tabla-err { font-size: 26px; color: var(--ink); width: 720px; }
+.tabla-err .mal { color: var(--accent); }
+.col-pasos { width: 888px; display: flex; flex-direction: column; gap: 20px; }
+.paso { display: flex; gap: 20px; }
+.paso .n { font-family: 'Libre Baskerville', Georgia, serif; font-size: 40px; font-weight: 700; color: var(--accent); width: 44px; }
+.paso div { display: flex; flex-direction: column; gap: 6px; width: 824px; }
+.paso h3 { font-size: 28px; }
+.paso .chico { font-size: 24px; }
+
+/* entrada escalonada */
+@keyframes subir { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.entra { animation: subir 500ms ease-out both; animation-delay: calc(var(--i) * 120ms); }
+</style></head><body>
+<section id="pregunta" data-transition="fade">
+<p class="ceja entra" style="--i:0">Pregunta · Extracción de datos</p>
+<h1 class="entra" style="--i:1">¿Cómo cambiaron los conflictos sociales entre agosto de 2025 y julio de 2026, y se escuchan en la radio de Huánuco?</h1>
+<p class="texto entra" style="--i:2">Reportes mensuales de la Defensoría del Pueblo, escaneados y leídos con OCR, y radio en vivo transcrita con Whisper.</p>
+<div class="datos-portada entra" style="--i:3">
+<div class="dato"><p class="num">10</p><p class="lbl">reportes escaneados (50 páginas)</p></div>
+<div class="dato"><p class="num">80</p><p class="lbl">cuadros encontrados con OCR</p></div>
+<div class="dato"><p class="num">5</p><p class="lbl">radios de Huánuco grabadas 3 minutos</p></div>
+</div>
+<div class="pie"><p>Juan Azula · 30 de noviembre de 2026</p><p>1 / 4</p></div>
+
+</section>
+
+<section id="tabla" class="papel" data-transition="fade">
+<p class="ceja">Datos · Defensoría del Pueblo</p>
+<h2>Conflictos sociales registrados, por mes (número de casos)</h2>
+<table class="tabla-def">
+<tr><th style="width:16%">Mes</th><th style="width:12%;text-align:right">Total</th><th style="width:12%;text-align:right">Activos</th><th style="width:18%;text-align:right">Socioambientales</th><th style="width:12%;text-align:right">Minería</th><th style="width:16%;text-align:right" class="acento">Hidrocarburos</th><th style="width:14%;text-align:right">Huánuco</th></tr>
+<tr><td>Ago 2025</td><td>195</td><td>148</td><td>98</td><td>59 *</td><td class="acento">30 *</td><td>6</td></tr>
+<tr><td>Set 2025</td><td>199</td><td>160</td><td>98</td><td>60</td><td class="acento">25</td><td>6</td></tr>
+<tr><td>Oct 2025</td><td>197</td><td>166</td><td>97</td><td>60</td><td class="acento">24</td><td>8</td></tr>
+<tr><td>Dic 2025</td><td>204</td><td>164</td><td>101</td><td>62</td><td class="acento">23</td><td>9</td></tr>
+<tr><td>Feb 2026</td><td>192</td><td>165</td><td>98</td><td>65</td><td class="acento">16</td><td>9</td></tr>
+<tr><td>Mar 2026</td><td>193</td><td>161</td><td>98</td><td>65</td><td class="acento">16</td><td>8</td></tr>
+<tr><td>Abr 2026</td><td>190</td><td>159</td><td>97</td><td>64</td><td class="acento">17</td><td>8</td></tr>
+<tr><td>May 2026</td><td>195</td><td>153</td><td>98</td><td>64</td><td class="acento">17</td><td>8</td></tr>
+<tr><td>Jun 2026</td><td>197</td><td>151</td><td>96</td><td>61</td><td class="acento">18</td><td>8</td></tr>
+<tr><td>Jul 2026</td><td>191</td><td>150</td><td>94</td><td>61</td><td class="acento">16</td><td>8</td></tr>
+</table>
+<div class="pie"><p>Fuente: datos/cuadro_*.csv · * Ago 2025 no suma su TOTAL (diap. 4) · Faltan nov 2025 y ene 2026</p><p>2 / 4</p></div>
+
+</section>
+
+<section id="hallazgo" class="oscuro" data-transition="fade">
+<p class="ceja entra" style="--i:0">Hallazgo</p>
+<h2 class="entra" style="--i:1">Los conflictos socioambientales se mantienen, pero cambia su composición</h2>
+<div class="cifras">
+<div class="cifra entra" style="--i:2">
+<h3>Hidrocarburos</h3>
+<p class="num">25 → 16</p>
+<p class="texto">casos entre setiembre de 2025 y julio de 2026: −36 %. Su peso en los socioambientales pasa de 25.5% a 17.0%.</p>
+</div>
+<div class="cifra entra" style="--i:3">
+<h3>Minería</h3>
+<p class="num">61.2% → 64.9%</p>
+<p class="texto">de los conflictos socioambientales en el mismo periodo (60 y 61 casos). Sigue siendo la actividad con más casos.</p>
+</div>
+</div>
+<p class="texto entra" style="--i:4">El total nacional se mueve poco (entre 190 y 204 casos) y los socioambientales siguen cerca de la mitad (98 → 94).</p>
+<div class="pie"><p>Fuente: datos/cuadro_conflictos_socioambientales_actividad.csv</p><p>3 / 4</p></div>
+
+</section>
+
+<section id="error">
+<p class="ceja">Verificación · Error encontrado</p>
+<h2>Agosto 2025: el cuadro de actividades no suma su TOTAL</h2>
+<div class="dos-col">
+<div class="col-tabla">
+<table class="tabla-err">
+<tr><th style="width:56%">Actividad</th><th style="width:20%;text-align:right">Conteo</th><th style="width:24%;text-align:right">%</th></tr>
+<tr><td>Minería</td><td>59</td><td>62.2%</td></tr>
+<tr><td>Hidrocarburos</td><td>30</td><td>30.0%</td></tr>
+<tr><td>Residuos y saneamiento</td><td>6</td><td>6.1%</td></tr>
+<tr><td>Otros</td><td>3</td><td>3.1%</td></tr>
+<tr><td>Energía</td><td>1</td><td>1.0%</td></tr>
+<tr><td>Forestales</td><td>1</td><td>1.0%</td></tr>
+<tr><td>Agroindustrial</td><td>0</td><td>0.0%</td></tr>
+<tr><td class="mal">Suma de las filas</td><td class="mal">100</td><td class="mal">103.4%</td></tr>
+<tr><td>TOTAL del cuadro</td><td>98</td><td>100.0%</td></tr>
+</table>
+<p class="chico">Cuadro N.° 17, reporte 258, página 4.</p>
+</div>
+<div class="col-pasos">
+<div class="paso"><p class="n">1</p><div><h3>Sumé las filas y las comparé con el TOTAL</h3><p class="chico">validar_cuadros.py revisa cada cuadro y cada mes: aquí las filas dan 100 y el TOTAL dice 98; los porcentajes, 103.4%.</p></div></div>
+<div class="paso"><p class="n">2</p><div><h3>Miré la imagen original del PDF</h3><p class="chico">El recorte de la página 4 muestra los mismos números: el OCR leyó bien, el error está en el documento.</p></div></div>
+<div class="paso"><p class="n">3</p><div><h3>Crucé conteo y porcentaje</h3><p class="chico">62.2% de 98 son 61 casos, no 59. El texto del reporte repite «62.2% (59 casos)».</p></div></div>
+<div class="paso"><p class="n">4</p><div><h3>Lo anoté sin corregirlo</h3><p class="chico">Queda en validacion_cuadros.csv, con PDF y página, y el análisis compara desde setiembre.</p></div></div>
+</div>
+</div>
+<div class="pie"><p>Fuente: datos/cuadro_conflictos_socioambientales_actividad.csv y datos/validacion_cuadros.csv</p><p>4 / 4</p></div>
+
+</section>
+
+<script>function ajustar(){var k=Math.min(1,window.innerWidth/1920);document.querySelectorAll("section").forEach(function(s){s.style.transform="scale("+k+")";s.style.transformOrigin="0 0";s.style.marginBottom=(20-1080*(1-k))+"px";});}window.addEventListener("resize",ajustar);ajustar();</script></body></html>

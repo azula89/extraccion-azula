@@ -7,7 +7,8 @@ Este repositorio convierte en datos dos fuentes difíciles de usar tal como vien
 2. **Radio en vivo.** Se graban a la vez varias emisoras de Huánuco, se transcriben con Whisper y se
    clasifica cada tramo como noticia, anuncio, publicidad, música o ruido.
 
-Con esos datos se escribió un informe de dos páginas: [`informe/informe.tex`](informe/informe.tex).
+Con esos datos se escribió un informe de dos páginas, [`informe/informe.tex`](informe/informe.tex), y una
+[presentación de 4 diapositivas](#presentación).
 
 ## Qué se hizo
 
@@ -94,6 +95,23 @@ hay que volver a anotar.
   suena sobre música. A cambio, el script marca como sospechosos los segmentos que parecen inventados
   (por ejemplo «Subtítulos… Amara.org» o «Música»).
 
+## Presentación
+
+Las 4 diapositivas son: la pregunta, la tabla de la Defensoría, el hallazgo y un error de la fuente
+detectado al verificar. Todas las cifras salen de los CSV de `datos/`.
+
+| | |
+|---|---|
+| ![Pregunta](presentacion/diapositivas/1-pregunta.png) | ![Tabla](presentacion/diapositivas/2-tabla.png) |
+| ![Hallazgo](presentacion/diapositivas/3-hallazgo.png) | ![Error](presentacion/diapositivas/4-error.png) |
+
+Hay dos formas de verla completa:
+
+- Descargar [`presentacion/presentacion.html`](presentacion/presentacion.html) y abrirlo en el
+  navegador. GitHub no muestra páginas HTML, solo su código.
+- Usar los archivos fuente de `presentacion/fuente/` (`deck.json`, `deck.css` y una página HTML por
+  diapositiva, con las notas del presentador).
+
 ## Estructura
 
 ```
@@ -102,5 +120,6 @@ scripts/          los seis programas descritos arriba
 datos/            resultados: OCR, cuadros en CSV, validación, radios.csv
 audio/            registro de grabaciones (los audios no se publican)
 informe/          informe.tex
+presentacion/     diapositivas en PNG, versión HTML y archivos fuente
 requirements.txt  paquetes y versiones exactas del entorno
 ```
